@@ -15,8 +15,14 @@
     // Pages où la bannière FREE s'affiche (nom de fichier sans .html)
     bannerPages: ["home", "quiz", "vocab", "fòmil", "exam", "milti", "defi", "ranking"],
 
-    free: { everyN: 1, minGapMs: 45 * 1000 },       // 1 interstitiel toutes les 2 "pauses", min 90s d'écart
-    pro:  { everyN: 6, minGapMs: 10 * 60 * 1000 },  // PRO : rare (toutes les 6 "pauses", min 10 min)
+    // Interstitiels : 1 pub toutes les N "pauses" d'une même page, avec un minimum d'écart.
+    free: { everyN: 3, minGapMs: 3 * 60 * 1000 },   // FREE : 1 pause sur 3, min 3 min d'écart
+    pro:  { everyN: 6, minGapMs: 10 * 60 * 1000 },  // PRO : rare (1 pause sur 6, min 10 min)
+
+    // Règles AdMob : JAMAIS d'interstitiel au chargement d'une page / à l'ouverture de l'app.
+    // Ces "reasons" sont appelées au chargement de la page (home.js, ranking.html, vocab.html) :
+    // on les ignore ici, donc aucune pub ne s'affiche quand l'élève ouvre l'écran.
+    blockedReasons: ["home", "ranking", "vocab_exit"],
 
     // Nòt (vocab / fòmil / egzamen) : 1 pub regardée = accès pendant X minutes
     // 0 = une pub À CHAQUE ouverture de matière / chapitre / examen
@@ -119,23 +125,22 @@
       try { global.AndroidAds.showInterstitial(); } catch (e) { interWait = null; resolve(false); }
     });
   }
-  // À appeler aux pauses naturelles (fin de leçon, fin de match, fin de journée de défi,
-  // ouverture de la home...). Compteur SÉPARÉ par page ("reason") : si tout partageait un
-  // seul compteur, le retour fréquent vers home.html (le bouton retour y ramène toujours)
-  // "mangeait" systématiquement le tour qui aurait dû revenir à quiz/milti/defi — un retour
-  // sur deux pile. La 1re pause de chaque page affiche TOUJOURS une pub (utile pour tester),
-  // ensuite 1 pause sur N pour cette page. Le délai minimum (lastInter), lui, reste partagé
-  // pour ne jamais montrer deux pubs coup sur coup, peu importe la page d'origine.
+  // À appeler aux VRAIES pauses naturelles uniquement (fin de leçon, fin de match, fin de journée
+  // de défi, retour d'un chapitre/examen vers la liste). Jamais à l'ouverture d'une page ni de l'app.
+  // Compteur SÉPARÉ par page ("reason") : 1 pause sur N pour cette page (N = everyN).
+  // Le délai minimum (lastInter) reste partagé pour ne jamais montrer deux pubs coup sur coup,
+  // peu importe la page d'origine.
   function maybeInterstitial(reason) {
     if (!inApp()) return;
     const key = reason || "generic";
+    if (NS4_ADS_CFG.blockedReasons.indexOf(key) !== -1) return;   // pas de pub au chargement d'une page
     const tier = isPro() ? NS4_ADS_CFG.pro : NS4_ADS_CFG.free;
     const s = load();
     s.counts = s.counts || {};
     s.counts[key] = (s.counts[key] || 0) + 1;
     save(s);
     const n = s.counts[key];
-    if (n !== 1 && (n - 1) % tier.everyN !== 0) return;
+    if (n % tier.everyN !== 0) return;
     if (Date.now() - (s.lastInter || 0) < tier.minGapMs) return;
     setTimeout(showInterstitial, 800);
   }
