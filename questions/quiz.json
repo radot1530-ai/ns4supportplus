@@ -1,0 +1,7037 @@
+{
+  "questions": [
+    {
+      "id": "q061",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=6 ak rezon 6. Konbyen u14 ye?",
+      "options": [
+        "90",
+        "86",
+        "85",
+        "84"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q062",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 60 + 0.75Yd. Konbyen konsomasyon an ye lè Yd = 3200?",
+      "options": [
+        "2461",
+        "2460",
+        "4920",
+        "2459"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q063",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 37 Ω gen yon kouran 2 A. Ki tansyon nan bòn li?",
+      "options": [
+        "84 V",
+        "75 V",
+        "37 V",
+        "74 V"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q064",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Kisa \"transfòmatè\" di oswa fè?",
+      "options": [
+        "li chanje valè yon tansyon altènatif",
+        "san fòs rezilta, yon kò rete an repo oswa an mouvman dwat inifòm",
+        "fòs ant de chaj depann de valè yo ak distans yo",
+        "sòm fòs yo egal mas fwa akselerasyon"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q065",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.7, konbyen PmS ye?",
+      "options": [
+        "2.3",
+        "-0.7",
+        "1.429",
+        "0.3"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q066",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[6, 2], [1, 6]]?",
+      "options": [
+        "33",
+        "68",
+        "34",
+        "-34"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q067",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"klinik\" an anglè?",
+      "options": [
+        "anxiety",
+        "nurse",
+        "garbage",
+        "clinic"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q068",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 4x^4. Konbyen f'(2) ye?",
+      "options": [
+        "127",
+        "256",
+        "130",
+        "128"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q069",
+      "matiere": "Panyòl",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"¡No ___ tan rápido!\"",
+      "options": [
+        "corras",
+        "corres",
+        "correr",
+        "corre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q070",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"granpè\" an panyòl?",
+      "options": [
+        "cuñada",
+        "cocina",
+        "medio ambiente",
+        "abuelo"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q071",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkin ki gen 13 kabòn?",
+      "options": [
+        "C13H24",
+        "C13H28",
+        "C13H13",
+        "C13H27"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q072",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "De kondansatè 4 µF ak 12 µF an seri. Ki kapasite ekivalan an?",
+      "options": [
+        "3 µF",
+        "5 µF",
+        "2 µF",
+        "16 µF"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q073",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Nan istwa ak jeyografi, kisa \"CECA\" ye?",
+      "options": [
+        "politik agrikòl komen Inyon Ewopeyèn",
+        "nouvèl politik ekonomik Lenin",
+        "entèdepandans ekonomi ak sosyete atravè planèt la",
+        "premye kominote ewopeyèn pou chabon ak asye"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q074",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 18, 22, 15, 3, 26?",
+      "options": [
+        "9",
+        "20",
+        "18",
+        "17"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q075",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"enflasyon\" ye?",
+      "options": [
+        "pati revni disponib ki pa konsome",
+        "demann total byen ak sèvis nan ekonomi an",
+        "monte jeneral ak dirab pri yo",
+        "mache ki gen kèk vandè pou anpil achtè"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q076",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "An ki lane sa a te pase: fen okipasyon ameriken an Ayiti?",
+      "options": [
+        "1934",
+        "1914",
+        "1949",
+        "1986"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q077",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki limit (114x + 1)/(6x - 3) lè x ale nan +∞?",
+      "options": [
+        "9.5",
+        "19",
+        "18",
+        "20"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q078",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 13 m/s ak akselerasyon 6 m/s². Ki vitès li apre 7 s?",
+      "options": [
+        "56 m/s",
+        "110 m/s",
+        "55 m/s",
+        "54 m/s"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q079",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 2 elèv nan yon gwoup 8 (lòd pa konte)?",
+      "options": [
+        "38",
+        "28",
+        "27",
+        "56"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q080",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 2 elèv nan yon gwoup 5 (lòd pa konte)?",
+      "options": [
+        "11",
+        "9",
+        "5",
+        "10"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q081",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 30 mH, kouran an varye a 35 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "2.05 V",
+        "2.1 V",
+        "0.525 V",
+        "1.05 V"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q082",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki lwa oswa aparèy ki koresponn ak: tansyon ak kouran an faz, epi LCω² = 1?",
+      "options": [
+        "rezonans RLC seri",
+        "galvanomèt",
+        "balans Cotton",
+        "premye lwa Kepler"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q083",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[2, 6], [5, 9]]?",
+      "options": [
+        "-24",
+        "-12",
+        "12",
+        "-10"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q084",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 1x² + 4x. Ki pant tanjant koub la nan x = 3?",
+      "options": [
+        "5",
+        "21",
+        "12",
+        "10"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q085",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki jan tèks ki gen karakteristik sa a: tèks ki defann yon pozisyon ak prèv pou konvenk?",
+      "options": [
+        "fab",
+        "lodyans",
+        "tèks agimantatif",
+        "nouvèl"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q086",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki wòl \"tiwoksin\"?",
+      "options": [
+        "règle metabolis debaz kò a",
+        "estimile pwodiksyon lèt",
+        "prepare kò a pou reyaji vit devan danje",
+        "fè to kalsyòm nan san desann"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q087",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=2, rezon 4. Ki sòm 7 premye tèm yo?",
+      "options": [
+        "98",
+        "99",
+        "97",
+        "100"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q088",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "De kondansatè 5 µF ak 20 µF an seri. Ki kapasite ekivalan an?",
+      "options": [
+        "6 µF",
+        "25 µF",
+        "14 µF",
+        "4 µF"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q089",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 15 kg a 21 m wotè?",
+      "options": [
+        "3150 J",
+        "3152 J",
+        "6300 J",
+        "1575 J"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q090",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki otè ki ekri \"Dezafi\"?",
+      "options": [
+        "Emile Célestin-Mégie",
+        "Jacques Roumain",
+        "Georges Sylvain",
+        "Frankétienne"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q091",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 300 a 339. Ki to kwasans lan?",
+      "options": [
+        "13%",
+        "6.5%",
+        "23%",
+        "39.5%"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q092",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Kisa figi estil \"antitèz\" ye?",
+      "options": [
+        "rapwoche de eleman ak yon mo konparatif",
+        "adousi yon reyalite ki di oswa choke",
+        "bay yon bagay oswa yon bèt karakteristik moun",
+        "mete de lide opoze youn bò kot lòt"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q093",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Konbyen mòl O2 ki nesesè pou konbisyon konplè 1 mòl C8H18?",
+      "options": [
+        "13.5",
+        "25",
+        "12.5",
+        "22.5"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q094",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 4x dx ant 0 ak 3.",
+      "options": [
+        "19",
+        "36",
+        "17",
+        "18"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q095",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 21 Ω gen yon kouran 10 A. Ki tansyon nan bòn li?",
+      "options": [
+        "420 V",
+        "210 V",
+        "211 V",
+        "212 V"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q096",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: dekonpozisyon glikojèn an glikoz?",
+      "options": [
+        "glikojenoliz",
+        "glikojenèz",
+        "transkripsyon",
+        "newòn"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q097",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"tè (pou plante)\" an anglè?",
+      "options": [
+        "sewage",
+        "soil",
+        "solar panel",
+        "garbage"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q098",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"You study at night, ___ you?\"",
+      "options": [
+        "aren't",
+        "won't",
+        "isn't",
+        "don't"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q099",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 2 kg k ap deplase a 13 m/s?",
+      "options": [
+        "169 J",
+        "84.5 J",
+        "171 J",
+        "170 J"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q100",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki jan tèks ki gen karakteristik sa a: resi fiksyon kout ak ti kantite pèsonaj, santre sou yon sèl entrig?",
+      "options": [
+        "kont",
+        "nouvèl",
+        "fab",
+        "pyès teyat"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q101",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"IDH\" ye?",
+      "options": [
+        "pati revni disponib ki pa konsome",
+        "endis ki konbine sante, edikasyon ak revni",
+        "tit ki reprezante yon kreyans sou yon antrepriz",
+        "depans konsomasyon ki depase revni disponib"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q102",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 10 + 24i?",
+      "options": [
+        "52",
+        "26",
+        "13",
+        "36"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q103",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 10x dx ant 0 ak 5.",
+      "options": [
+        "125",
+        "126",
+        "127",
+        "135"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q104",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 30 mH, kouran an varye a 6 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "0.18 V",
+        "1.18 V",
+        "180 V",
+        "0.36 V"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q105",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"fenotip\" ye?",
+      "options": [
+        "kwazman ak yon endividi omozigòt resesif",
+        "konstitisyon jenetik yon moun",
+        "fabrikasyon glikojèn apati glikoz",
+        "karaktè yon moun ki parèt"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q106",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ekonomik ki vle di: endis ki konbine sante, edikasyon ak revni?",
+      "options": [
+        "epay",
+        "twòk",
+        "monopòl",
+        "IDH"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q107",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"She ___ her phone right now.\"",
+      "options": [
+        "has use",
+        "use",
+        "used to using",
+        "is using"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q108",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 32, 8, 11, 4, 19?",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "5.5"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q109",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 4 µF anmagazine anba 40 V?",
+      "options": [
+        "160 µJ",
+        "1600 µJ",
+        "3200 µJ",
+        "3210 µJ"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q110",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Kisa ki karakterize \"sendwòm Turner\"?",
+      "options": [
+        "fòmil kwomozomik 47,XXX",
+        "fòmil kwomozomik 47,XXY",
+        "emoglobin nòmal ki ranplase pa emoglobin S",
+        "fòmil kwomozomik 45,X"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q111",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon sikui RL seri, R = 32 Ω ak Lω = 60 Ω. Ki enpedans li?",
+      "options": [
+        "69 Ω",
+        "68 Ω",
+        "92 Ω",
+        "34 Ω"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q112",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Kisa figi estil \"anafò\" ye?",
+      "options": [
+        "rapwoche de eleman san mo konparatif",
+        "di kontrè sa moun nan panse pou moke",
+        "repete menm mo a nan kòmansman plizyè vè oswa fraz",
+        "ranje tèm yo nan yon lòd k ap monte oswa desann"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q113",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 52 pitit, konbyen an teyori ki fenotip resesif?",
+      "options": [
+        "14",
+        "13",
+        "23",
+        "52"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q114",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"plaj\" an panyòl?",
+      "options": [
+        "cocina",
+        "playa",
+        "ciencia",
+        "abuelo"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q115",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "Kisa ki rive an 1946 nan istwa?",
+      "options": [
+        "Dezyèm Gè Mondyal la kòmanse",
+        "Mussolini pran pouvwa an Itali",
+        "mouvman popilè ki ranvèse Lescot an Ayiti",
+        "Premye Gè Mondyal la fini"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q116",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki figi estil ki koresponn ak: ranje tèm yo nan yon lòd k ap monte oswa desann?",
+      "options": [
+        "pèsonifikasyon",
+        "ipèbòl",
+        "eufemis",
+        "gradasyon"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q117",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "De kondansatè 8 µF ak 8 µF an seri. Ki kapasite ekivalan an?",
+      "options": [
+        "16 µF",
+        "3 µF",
+        "14 µF",
+        "4 µF"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q118",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"monopòl\" ye?",
+      "options": [
+        "pati revni disponib ki pa konsome",
+        "demann total byen ak sèvis nan ekonomi an",
+        "echanj byen kont byen san lajan",
+        "mache ki gen yon sèl vandè pou anpil achtè"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q119",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Yon Leta gen 830 milya rekèt ak 380 milya depans. Ki sòld bidjè a?",
+      "options": [
+        "+450 milya",
+        "+1210 milya",
+        "-450 milya",
+        "+460 milya"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q120",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon swit jeyometrik gen u1=1 ak rezon 3. Konbyen u4 ye?",
+      "options": [
+        "27",
+        "81",
+        "13.5",
+        "54"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q121",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan chimi òganik, kisa \"rediksyon\" ye?",
+      "options": [
+        "atòm ki ajoute sou yon lyezon miltip",
+        "ekilib ant de izomè pa deplasman yon atòm idwojèn",
+        "reyaksyon ki ajoute dihydwojèn",
+        "gany elektwon"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q122",
+      "matiere": "Panyòl",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"Este regalo es ___ ti.\"",
+      "options": [
+        "desde",
+        "para",
+        "tras",
+        "por"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q123",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 18 kg k ap deplase a 4 m/s?",
+      "options": [
+        "145 J",
+        "144 J",
+        "143 J",
+        "146 J"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q124",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Yon Leta gen 860 milya rekèt ak 150 milya depans. Ki sòld bidjè a?",
+      "options": [
+        "-710 milya",
+        "+710 milya",
+        "+1010 milya",
+        "+720 milya"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q125",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"fosil\" ye?",
+      "options": [
+        "wòch ki gen mineral itil ase pou eksplwate",
+        "teyori ki di lavi soti nan lespas",
+        "yon kouch gen menm laj sou tout etandi li",
+        "rès oswa tras yon èt vivan ansyen ki konsève nan wòch"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q126",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki wòl \"pwojestewòn\"?",
+      "options": [
+        "prepare matris la pou yon gwosès",
+        "prepare kò a pou reyaji vit devan danje",
+        "estimile pwodiksyon lèt",
+        "fè to sik nan san desann"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q127",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 8 µF anmagazine anba 160 V?",
+      "options": [
+        "102399 µJ",
+        "51200 µJ",
+        "102400 µJ",
+        "204800 µJ"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q128",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 5, 4, 35, 13, 17?",
+      "options": [
+        "12",
+        "6.5",
+        "35",
+        "13"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q129",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ekonomik ki vle di: valè pwodiksyon final sou teritwa yon peyi pandan yon peryòd?",
+      "options": [
+        "PIB",
+        "obligasyon",
+        "devlopman",
+        "demann agrege"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q130",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Yon Leta gen 650 milya rekèt ak 500 milya depans. Ki sòld bidjè a?",
+      "options": [
+        "+160 milya",
+        "-150 milya",
+        "+150 milya",
+        "+1150 milya"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q131",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 36 pitit, konbyen an teyori ki eterozigòt?",
+      "options": [
+        "18",
+        "9",
+        "27",
+        "17"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q132",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon kapital 4000 goud plase ak enterè senp 6% pa an pandan 5 an. Konbyen enterè sa bay?",
+      "options": [
+        "1201 goud",
+        "600 goud",
+        "1210 goud",
+        "1200 goud"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q133",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"fosil fasyès\" ye?",
+      "options": [
+        "yon kouch gen menm laj sou tout etandi li",
+        "fosil ki enfòme sou anviwonman kote wòch la te fòme",
+        "kouch wòch sedimantè",
+        "rès oswa tras yon èt vivan ansyen ki konsève nan wòch"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q134",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Mank ki vitamin ki bay: eskòbi?",
+      "options": [
+        "vitamin B1",
+        "vitamin K",
+        "vitamin D",
+        "vitamin C"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q135",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "Kisa ki rive an 1957 nan istwa?",
+      "options": [
+        "Trete Wòm nan",
+        "chit rejim Duvalier a",
+        "Ekspozisyon entènasyonal Pòtoprens",
+        "Dezyèm Gè Mondyal la kòmanse"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q136",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki eleman ki gen wòl sa a: fè to sik nan san desann?",
+      "options": [
+        "ensilin",
+        "adrenalin",
+        "pwojestewòn",
+        "kalsitonin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q137",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkàn ki gen 2 kabòn? (C=12, H=1)",
+      "options": [
+        "30 g/mol",
+        "31 g/mol",
+        "29 g/mol",
+        "60 g/mol"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q138",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki wòl \"pwolaktin\"?",
+      "options": [
+        "fè to sik nan san desann",
+        "estimile pwodiksyon lèt",
+        "règle metabolis debaz kò a",
+        "prepare matris la pou yon gwosès"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q139",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki tèm jeyoloji ki vle di: yon kouch ki anba pi ansyen pase sa ki anlè l?",
+      "options": [
+        "prensip rekoupman",
+        "prensip sipèpozisyon",
+        "fiksis",
+        "pansperimi"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q140",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Konbyen mòl O2 ki nesesè pou konbisyon konplè 1 mòl C10H22?",
+      "options": [
+        "15.5",
+        "14.5",
+        "31",
+        "25.5"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q141",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"vivienda\" vle di?",
+      "options": [
+        "bòpè",
+        "kizin",
+        "lojman",
+        "granpè"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q142",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil Al4C3?",
+      "options": [
+        "kabid aliminyòm",
+        "asid nitrik",
+        "pwopan",
+        "etilèn (etèn)"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q143",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an watt?",
+      "options": [
+        "pisans",
+        "entansite kouran",
+        "flux mayetik",
+        "enèji"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q144",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[7, 4], [6, 4]]?",
+      "options": [
+        "2",
+        "4",
+        "14",
+        "52"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q145",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 20 mH, kouran an varye a 22 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "1.44 V",
+        "10.44 V",
+        "0.44 V",
+        "0.22 V"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q146",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 33, 26, 11, 15, 14?",
+      "options": [
+        "17",
+        "30",
+        "15",
+        "14"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q147",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"syans\" an panyòl?",
+      "options": [
+        "ciencia",
+        "cocina",
+        "salud",
+        "lejos"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q148",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Ki mwayèn seri sa a: 19, 2, 3, 9, 27?",
+      "options": [
+        "13",
+        "24",
+        "12",
+        "14"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q149",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 12x dx ant 0 ak 6.",
+      "options": [
+        "217",
+        "108",
+        "432",
+        "216"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q150",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil CH3OH?",
+      "options": [
+        "asid etanoyik",
+        "kabid aliminyòm",
+        "metanòl",
+        "etanal"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q151",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki tèm ki vle di: anpil ti molekil ki asanble pou fè yon gwo molekil?",
+      "options": [
+        "adisyon",
+        "sibstitisyon",
+        "izomè",
+        "polimerizasyon"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q152",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 500 a 550. Ki to kwasans lan?",
+      "options": [
+        "20%",
+        "5%",
+        "10%",
+        "50.5%"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q153",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"The app ___ he created is useful.\"",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "where"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q154",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 8x^3. Konbyen f'(1) ye?",
+      "options": [
+        "8",
+        "24",
+        "25",
+        "34"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q155",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.6, konbyen PmS ye?",
+      "options": [
+        "0.2",
+        "-0.6",
+        "0.4",
+        "1.4"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q156",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 18 kg a 25 m wotè?",
+      "options": [
+        "4502 J",
+        "4500 J",
+        "9000 J",
+        "2250 J"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q157",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=590, I=50, G=50, X=40, M=50. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "680",
+        "682",
+        "681",
+        "679"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q158",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Kisa ki karakterize \"pyès teyat\"?",
+      "options": [
+        "long resi an pwoz ak plizyè pèsonaj ak yon entrig devlope",
+        "tèks ki defann yon pozisyon ak prèv pou konvenk",
+        "tèks ki fèt pou aktè jwe sou sèn",
+        "resi kout moun rakonte ak imè, ki soti nan lavi toulejou"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q159",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"newòn\" ye?",
+      "options": [
+        "kwazman ak yon endividi omozigòt resesif",
+        "endividi ki gen de alèl idantik pou yon jèn",
+        "selil nè ki transmèt mesaj nève",
+        "dekonpozisyon glikojèn an glikoz"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q160",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan 25°C, ki pH yon solisyon baz fò monobazik ak konsantrasyon 10^-3 mol/L?",
+      "options": [
+        "21",
+        "11",
+        "22",
+        "7"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q161",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 8 Ω gen yon kouran 8 A. Ki tansyon nan bòn li?",
+      "options": [
+        "128 V",
+        "64 V",
+        "74 V",
+        "66 V"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q162",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Kisa ki karakterize \"sibstitisyon\"?",
+      "options": [
+        "ranplasman yon nikleyotid pa yon lòt",
+        "pèt yon moso materyèl jenetik",
+        "ajoute youn oswa plizyè nikleyotid",
+        "twa kwomozòm 21 (trizomi 21)"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q163",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"opinyon\" ye?",
+      "options": [
+        "etid premye prensip ak kòz reyalite a",
+        "tout sa moun aprann ak kreye nan sosyete",
+        "jijman yon moun kenbe san prèv ase",
+        "sa ki la san entèvansyon moun"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q164",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkin ki gen 14 kabòn? (C=12, H=1)",
+      "options": [
+        "193 g/mol",
+        "97 g/mol",
+        "192 g/mol",
+        "194 g/mol"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q165",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Mank ki vitamin ki bay: rachitis?",
+      "options": [
+        "vitamin A",
+        "vitamin D",
+        "vitamin B1",
+        "vitamin B3 (PP)"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q166",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fanmi òganik ki gen gwoup –CONH2?",
+      "options": [
+        "asid kaboksilik yo",
+        "amid yo",
+        "etè-oksid yo",
+        "alkòl yo"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q167",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 5x² + 9x. Ki pant tanjant koub la nan x = 4?",
+      "options": [
+        "49",
+        "51",
+        "24.5",
+        "50"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q168",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 15 + 36i?",
+      "options": [
+        "41",
+        "49",
+        "19.5",
+        "39"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q169",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki lwa oswa aparèy ki koresponn ak: li chanje valè yon tansyon altènatif?",
+      "options": [
+        "transfòmatè",
+        "lwa Lenz",
+        "galvanomèt",
+        "rezonans RLC seri"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q170",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 8 kg a 6 m wotè?",
+      "options": [
+        "480 J",
+        "240 J",
+        "48 J",
+        "490 J"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q171",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkin ki gen 4 kabòn?",
+      "options": [
+        "C4H8",
+        "C4H6",
+        "C4H10",
+        "C4H4"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q172",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 17, 8, 25, 6, 15?",
+      "options": [
+        "15",
+        "16",
+        "25",
+        "17"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q173",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Ki nosyon filozofik ki vle di: kapasite pou jije sa ki byen oswa mal?",
+      "options": [
+        "konsyans moral",
+        "filozofi",
+        "verite",
+        "nati"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q174",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"asid etanoyik\"?",
+      "options": [
+        "CH3COOH",
+        "Al4C3",
+        "CaC2",
+        "CH3CHO"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q175",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"reflèks ine\" ye?",
+      "options": [
+        "reyaksyon otomatik yon moun fèt avè l",
+        "antikò plasmosit yo pwodui",
+        "kopi enfòmasyon ADN an sou ARN mesaje",
+        "kwazman ak yon endividi omozigòt resesif"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q176",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 3x² + 7x. Ki pant tanjant koub la nan x = 6?",
+      "options": [
+        "21.5",
+        "42",
+        "43",
+        "150"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q177",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkàn ki gen 11 kabòn? (C=12, H=1)",
+      "options": [
+        "78 g/mol",
+        "156 g/mol",
+        "155 g/mol",
+        "154 g/mol"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q178",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Kisa figi estil \"konparezon\" ye?",
+      "options": [
+        "mete de lide opoze youn bò kot lòt",
+        "rapwoche de eleman ak yon mo konparatif",
+        "bay yon bagay oswa yon bèt karakteristik moun",
+        "ranplase yon mo pa yon lòt ki gen yon rapò lojik avè l"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q179",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 2 boul wouj ak 3 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "3/5",
+        "1/5",
+        "2/3",
+        "2/5"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q180",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"fiksis\" ye?",
+      "options": [
+        "teyori ki di espès yo pa janm chanje",
+        "kouch wòch sedimantè",
+        "teyori evolisyon pa seleksyon natirèl",
+        "teyori ki di lavi soti nan lespas"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q181",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"rejis langaj\" ye?",
+      "options": [
+        "sans anplis yon mo pran selon kontèks ak santiman",
+        "rapòte pawòl yon moun egzakteman jan li di yo",
+        "nivo langaj yon moun chwazi selon sitiyasyon an",
+        "ansanm sans yon menm mo kapab genyen"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q182",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: karaktè yon moun ki parèt?",
+      "options": [
+        "transkripsyon",
+        "fenotip",
+        "neoglikojenèz",
+        "reflèks ine"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q183",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=320, I=70, G=50, X=110, M=110. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "441",
+        "440",
+        "439",
+        "880"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q184",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Konbyen mòl O2 ki nesesè pou konbisyon konplè 1 mòl C6H14?",
+      "options": [
+        "19",
+        "9.5",
+        "10.5",
+        "11.5"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q185",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki eleman ki gen wòl sa a: estimile kwasans zo ak misk?",
+      "options": [
+        "pwojestewòn",
+        "adrenalin",
+        "òmòn kwasans",
+        "glikagon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q186",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an volt?",
+      "options": [
+        "tansyon",
+        "kapasite yon kondansatè",
+        "frekans",
+        "fòs"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q187",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=530, I=160, G=140, X=30, M=100. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "760",
+        "380",
+        "1520",
+        "960"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q188",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"imiwoglobilin\" ye?",
+      "options": [
+        "antikò plasmosit yo pwodui",
+        "selil nè ki transmèt mesaj nève",
+        "endividi ki gen de alèl diferan pou yon jèn",
+        "dekonpozisyon glikojèn an glikoz"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q189",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 2 µF anmagazine anba 50 V?",
+      "options": [
+        "2510 µJ",
+        "2502 µJ",
+        "5000 µJ",
+        "2500 µJ"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q190",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 260 + 0.7Yd. Konbyen konsomasyon an ye lè Yd = 5900?",
+      "options": [
+        "4400",
+        "4390",
+        "5640",
+        "8780"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q191",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil CH3COCH3?",
+      "options": [
+        "metan",
+        "benzèn",
+        "pwopanòn",
+        "asid etanoyik"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q192",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"We have been ___ since morning.\"",
+      "options": [
+        "work",
+        "works",
+        "working",
+        "worked"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q193",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"cuñada\" vle di?",
+      "options": [
+        "plaj",
+        "bèlsè",
+        "bèl",
+        "sante"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q194",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Konbyen mòl O2 ki nesesè pou konbisyon konplè 1 mòl C4H10?",
+      "options": [
+        "16.5",
+        "4",
+        "6.5",
+        "3.25"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q195",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon kapital 5000 goud plase ak enterè senp 9% pa an pandan 3 an. Konbyen enterè sa bay?",
+      "options": [
+        "1352 goud",
+        "1351 goud",
+        "1349 goud",
+        "1350 goud"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q196",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: selil nè ki transmèt mesaj nève?",
+      "options": [
+        "newòn",
+        "neoglikojenèz",
+        "reflèks ine",
+        "fenotip"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q197",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an radyan pa segonn?",
+      "options": [
+        "fòs",
+        "rezistans",
+        "pilsasyon",
+        "tansyon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q198",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 18 Ω gen yon kouran 5 A. Ki tansyon nan bòn li?",
+      "options": [
+        "90 V",
+        "180 V",
+        "100 V",
+        "45 V"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q199",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: fason moun k ap pale a montre pozisyon li sou sa l ap di?",
+      "options": [
+        "chan semantik",
+        "konotasyon",
+        "rejis langaj",
+        "modalizasyon"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q200",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"debwazman\" an anglè?",
+      "options": [
+        "rainfall",
+        "deforestation",
+        "charcoal",
+        "healthy"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q201",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Yon kondiktè 0.1 m ak 4 A pèpandikilè ak yon chan 0.1 T. Ki fòs Laplace la?",
+      "options": [
+        "-0.96 N",
+        "0.04 N",
+        "2.04 N",
+        "10.04 N"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q202",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Kisa \"rezonans RLC seri\" di oswa fè?",
+      "options": [
+        "tansyon ak kouran an faz, epi LCω² = 1",
+        "tout aksyon gen yon reyaksyon egal e opoze",
+        "san fòs rezilta, yon kò rete an repo oswa an mouvman dwat inifòm",
+        "planèt yo swiv yon elips ak solèy la nan yon fwaye"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q203",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 14x dx ant 0 ak 2.",
+      "options": [
+        "56",
+        "28",
+        "27",
+        "14"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q204",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil CH3CHO?",
+      "options": [
+        "etan",
+        "asid etanoyik",
+        "kabid aliminyòm",
+        "etanal"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q205",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 16 + 30i?",
+      "options": [
+        "36",
+        "34",
+        "17",
+        "46"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q206",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ekonomik ki vle di: depans Leta depase rekèt li?",
+      "options": [
+        "katèl",
+        "defisi bidjetè",
+        "kwasans ekonomik",
+        "monopòl"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q207",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 14 m/s ak akselerasyon 5 m/s². Ki vitès li apre 8 s?",
+      "options": [
+        "40 m/s",
+        "27 m/s",
+        "54 m/s",
+        "64 m/s"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q208",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"omozigòt\" ye?",
+      "options": [
+        "fabrikasyon glikojèn apati glikoz",
+        "endividi ki gen de alèl idantik pou yon jèn",
+        "fabrikasyon glikoz apati sibstans ki pa glisid",
+        "endividi ki gen de alèl diferan pou yon jèn"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q209",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki kategori gramatikal ki gen wòl sa a: lye de mo, de gwoup mo oswa de pwopozisyon?",
+      "options": [
+        "entèjeksyon",
+        "adjektif",
+        "pwonon",
+        "konjonksyon"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q210",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 500 a 545. Ki to kwasans lan?",
+      "options": [
+        "9%",
+        "45.5%",
+        "8%",
+        "18%"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q211",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"screen time\" vle di?",
+      "options": [
+        "enjenyè",
+        "an sante",
+        "tan pase devan ekran",
+        "klinik"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q212",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan 25°C, ki pH yon solisyon baz fò monobazik ak konsantrasyon 10^-2 mol/L?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "22"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q213",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=4, rezon 5. Ki sòm 7 premye tèm yo?",
+      "options": [
+        "132",
+        "273",
+        "143",
+        "133"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q214",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 34 Ω gen yon kouran 2 A. Ki tansyon nan bòn li?",
+      "options": [
+        "67 V",
+        "136 V",
+        "78 V",
+        "68 V"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q215",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Nan istwa ak jeyografi, kisa \"kolektivizasyon\" ye?",
+      "options": [
+        "Stalin mete tè yo ansanm anba kontwòl Leta",
+        "politik agrikòl komen Inyon Ewopeyèn",
+        "gè zeklè lame alman an",
+        "premye kominote ewopeyèn pou chabon ak asye"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q216",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fanmi òganik ki gen gwoup –O– ant de chenn kabone?",
+      "options": [
+        "etè-oksid yo",
+        "aldeyid yo",
+        "sèton yo",
+        "alkòl yo"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q217",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Ki mwayèn seri sa a: 4, 12, 4, 15, 55?",
+      "options": [
+        "18",
+        "17",
+        "28",
+        "19"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q218",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 3 elèv nan yon gwoup 8 (lòd pa konte)?",
+      "options": [
+        "336",
+        "112",
+        "55",
+        "56"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q219",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan gramè, ki wòl \"prepozisyon\"?",
+      "options": [
+        "lye de mo, de gwoup mo oswa de pwopozisyon",
+        "eksprime yon emosyon sibit ak yon mo izole",
+        "nonmen yon moun, yon bèt, yon bagay oswa yon lide",
+        "mete yon eleman an rapò ak yon lòt andedan fraz la"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q220",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 6x^4. Konbyen f'(3) ye?",
+      "options": [
+        "648",
+        "324",
+        "650",
+        "486"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q221",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki pati reyèl pwodwi (7 + 9i)(1 + i)?",
+      "options": [
+        "8",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q222",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 1x² + 5x. Ki pant tanjant koub la nan x = 5?",
+      "options": [
+        "50",
+        "30",
+        "15",
+        "17"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q223",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"glikoz\"?",
+      "options": [
+        "C6H12O6",
+        "Al4C3",
+        "CaC2",
+        "CH3COOH"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q224",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki kategori gramatikal ki gen wòl sa a: modifye sans yon vèb, yon adjektif oswa yon lòt advèb?",
+      "options": [
+        "pwonon",
+        "konjonksyon",
+        "detèminan",
+        "advèb"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q225",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: lefèt yon mo gen plizyè sans?",
+      "options": [
+        "konotasyon",
+        "polisemi",
+        "denotasyon",
+        "modalizasyon"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q226",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"chan leksikal\" ye?",
+      "options": [
+        "ansanm mo ki gen rapò ak yon menm tèm",
+        "rapòte pawòl yon moun andedan fraz pa naratè a",
+        "fòme yon mo ak de oswa plizyè mo ki gen sans pa yo",
+        "sans debaz yon mo jan diksyonè bay li"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q227",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Mank ki vitamin ki bay: pwoblèm koagilasyon san?",
+      "options": [
+        "vitamin C",
+        "vitamin B1",
+        "vitamin K",
+        "vitamin A"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q228",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Nan istwa ak jeyografi, kisa \"totalitaris\" ye?",
+      "options": [
+        "rejim ki kontwole tout aspè lavi sosyete a",
+        "premye kominote ewopeyèn pou chabon ak asye",
+        "Stalin mete tè yo ansanm anba kontwòl Leta",
+        "gè zeklè lame alman an"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q229",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: gè zeklè lame alman an?",
+      "options": [
+        "rezistans",
+        "Blitzkrieg",
+        "New Deal",
+        "PAC"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q230",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkèn ki gen 11 kabòn? (C=12, H=1)",
+      "options": [
+        "152 g/mol",
+        "154 g/mol",
+        "143 g/mol",
+        "308 g/mol"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q231",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Ki mwayèn seri sa a: 13, 19, 6, 13, 49?",
+      "options": [
+        "20",
+        "40",
+        "19",
+        "22"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q232",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki lwa oswa aparèy ki koresponn ak: li pèmèt mezire valè yon chan mayetik inifòm?",
+      "options": [
+        "transfòmatè",
+        "premye lwa Kepler",
+        "twazyèm lwa Newton",
+        "balans Cotton"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q233",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil C6H12O6?",
+      "options": [
+        "asid silfirik",
+        "glikoz",
+        "metanòl",
+        "asid etanoyik"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q234",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Ki nosyon filozofik ki vle di: refleksyon sou byen, mal ak fason pou moun aji?",
+      "options": [
+        "filozofi",
+        "etik",
+        "nati",
+        "disètasyon"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q235",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 60 mH, kouran an varye a 45 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "2.7 V",
+        "12.7 V",
+        "5.4 V",
+        "4.7 V"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q236",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: premye kominote ewopeyèn pou chabon ak asye?",
+      "options": [
+        "Blitzkrieg",
+        "CECA",
+        "rezistans",
+        "NEP"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q237",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "Kisa ki rive an 1917 nan istwa?",
+      "options": [
+        "Revolisyon ris yo",
+        "Premye Gè Mondyal la kòmanse",
+        "Premye Gè Mondyal la fini",
+        "fen okipasyon ameriken an Ayiti"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q238",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Si pwopansyon majinal pou konsome a se 0.6, ki miltiplikatè keynezyen an?",
+      "options": [
+        "1.667",
+        "5",
+        "2.5",
+        "4.5"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q239",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=270, I=200, G=120, X=120, M=100. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "610",
+        "305",
+        "590",
+        "612"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q240",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki otè ki ekri \"Siloyiz\"?",
+      "options": [
+        "Emmanuel Eugène",
+        "Frankétienne",
+        "Raoul Altidor",
+        "Frantz Kiki Wainright"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q241",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Kisa figi estil \"oksimò\" ye?",
+      "options": [
+        "kole de mo ki gen sans kontrè nan menm gwoup la",
+        "deziyen yon tout pa yon pati, oswa yon pati pa tout la",
+        "rapwoche de eleman ak yon mo konparatif",
+        "rapwoche de eleman san mo konparatif"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q242",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki pati reyèl pwodwi (8 + 2i)(1 + i)?",
+      "options": [
+        "8",
+        "6",
+        "3",
+        "12"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q243",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "De kondansatè 10 µF ak 15 µF an seri. Ki kapasite ekivalan an?",
+      "options": [
+        "5 µF",
+        "12 µF",
+        "6 µF",
+        "3 µF"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q244",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=410, I=120, G=50, X=50, M=120. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "509",
+        "512",
+        "510",
+        "1020"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q245",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki tèm jeyoloji ki vle di: fosil ki enfòme sou anviwonman kote wòch la te fòme?",
+      "options": [
+        "fosil fasyès",
+        "fosil",
+        "pansperimi",
+        "gang"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q246",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.4, konbyen PmS ye?",
+      "options": [
+        "0.3",
+        "1.4",
+        "2.6",
+        "0.6"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q247",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon swit jeyometrik gen u1=2 ak rezon 3. Konbyen u5 ye?",
+      "options": [
+        "162",
+        "172",
+        "163",
+        "161"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q248",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 900 a 936. Ki to kwasans lan?",
+      "options": [
+        "36.5%",
+        "8%",
+        "4%",
+        "3%"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q249",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki tèm jeyoloji ki vle di: ansyen teyori ki di lavi soti nan matyè ki pa vivan?",
+      "options": [
+        "pansperimi",
+        "minerè",
+        "jenerasyon espontane",
+        "prensip sipèpozisyon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q250",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki inite SI pou entansite kouran?",
+      "options": [
+        "farad",
+        "volt pa mèt",
+        "coulomb",
+        "anpè"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q251",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 64 pitit, konbyen an teyori ki fenotip resesif?",
+      "options": [
+        "16",
+        "64",
+        "15",
+        "17"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q252",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: fòme yon mo ak yon prefiks oswa yon sifiks?",
+      "options": [
+        "chan leksikal",
+        "derivasyon",
+        "rejis langaj",
+        "konpozisyon"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q253",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 52 pitit, konbyen an teyori ki eterozigòt?",
+      "options": [
+        "36",
+        "26",
+        "39",
+        "27"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q254",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki jan tèks ki gen karakteristik sa a: long resi an pwoz ak plizyè pèsonaj ak yon entrig devlope?",
+      "options": [
+        "woman",
+        "pyès teyat",
+        "kont",
+        "nouvèl"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q255",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil C2H5OH?",
+      "options": [
+        "etanòl",
+        "metan",
+        "asid nitrik",
+        "benzèn"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q256",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Kisa ki karakterize \"daltonis\"?",
+      "options": [
+        "pèt yon moso materyèl jenetik",
+        "difikilte pou distenge sèten koulè",
+        "fòmil kwomozomik 45,X",
+        "mank pigman melanin"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q257",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki lwa oswa aparèy ki koresponn ak: san fòs rezilta, yon kò rete an repo oswa an mouvman dwat inifòm?",
+      "options": [
+        "galvanomèt",
+        "balans Cotton",
+        "premye lwa Kepler",
+        "premye lwa Newton"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q258",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Ki maladi oswa pwoblèm mank \"vitamin B12\" bay?",
+      "options": [
+        "pelag",
+        "kseroftalmi",
+        "anemi megaloblastik",
+        "beriberi"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q259",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 8x^3. Konbyen f'(2) ye?",
+      "options": [
+        "64",
+        "95",
+        "106",
+        "96"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q260",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 6 boul wouj ak 11 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "1/17",
+        "6/17",
+        "11/17",
+        "7/17"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q261",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=11 ak rezon 2. Konbyen u8 ye?",
+      "options": [
+        "35",
+        "25",
+        "24",
+        "26"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q262",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki non yo bay: fòmil kwomozomik 47,XXY?",
+      "options": [
+        "albinis",
+        "sibstitisyon",
+        "daltonis",
+        "sendwòm Klinefelter"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q263",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"epistemoloji\" ye?",
+      "options": [
+        "kapasite pou jije sa ki byen oswa mal",
+        "akò ant sa moun di ak sa ki reyèl",
+        "rechèch sajès atravè refleksyon rasyonèl",
+        "etid kritik syans ak konesans syantifik"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q264",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Mank ki vitamin ki bay: kseroftalmi?",
+      "options": [
+        "vitamin A",
+        "vitamin B3 (PP)",
+        "vitamin B12",
+        "vitamin K"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q265",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"modalizasyon\" ye?",
+      "options": [
+        "fason moun k ap pale a montre pozisyon li sou sa l ap di",
+        "rapòte pawòl yon moun egzakteman jan li di yo",
+        "sans debaz yon mo jan diksyonè bay li",
+        "ansanm sans yon menm mo kapab genyen"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q266",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan 25°C, ki pH yon solisyon baz fò monobazik ak konsantrasyon 10^-6 mol/L?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "9"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q267",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=1, rezon 4. Ki sòm 12 premye tèm yo?",
+      "options": [
+        "277",
+        "588",
+        "276",
+        "275"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q268",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki pati reyèl pwodwi (4 + 2i)(1 + i)?",
+      "options": [
+        "4",
+        "1",
+        "12",
+        "2"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q269",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"support\" vle di?",
+      "options": [
+        "sipò",
+        "fatra",
+        "enkyetid",
+        "blakawout"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q270",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon swit jeyometrik gen u1=2 ak rezon 2. Konbyen u6 ye?",
+      "options": [
+        "32",
+        "63",
+        "64",
+        "66"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q271",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 3 boul wouj ak 10 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "3/10",
+        "4/13",
+        "3/13",
+        "1/13"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q272",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Mank ki vitamin ki bay: beriberi?",
+      "options": [
+        "vitamin A",
+        "vitamin C",
+        "vitamin K",
+        "vitamin B1"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q273",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"cocina\" vle di?",
+      "options": [
+        "kizin",
+        "granpè",
+        "lojman",
+        "maladi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q274",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkèn ki gen 13 kabòn? (C=12, H=1)",
+      "options": [
+        "364 g/mol",
+        "169 g/mol",
+        "182 g/mol",
+        "192 g/mol"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q275",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki kategori gramatikal ki gen wòl sa a: bay yon kalite oswa yon karakteristik sou yon non?",
+      "options": [
+        "prepozisyon",
+        "vèb",
+        "non",
+        "adjektif"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q276",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan gramè, ki wòl \"entèjeksyon\"?",
+      "options": [
+        "eksprime yon aksyon oswa yon eta",
+        "eksprime yon emosyon sibit ak yon mo izole",
+        "modifye sans yon vèb, yon adjektif oswa yon lòt advèb",
+        "nonmen yon moun, yon bèt, yon bagay oswa yon lide"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q277",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 7, 32, 37, 29, 19?",
+      "options": [
+        "29",
+        "28",
+        "37",
+        "39"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q278",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 3 + 4i?",
+      "options": [
+        "15",
+        "5",
+        "7",
+        "4"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q279",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 48 pitit, konbyen an teyori ki fenotip resesif?",
+      "options": [
+        "48",
+        "12",
+        "14",
+        "13"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q280",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 8x^4. Konbyen f'(2) ye?",
+      "options": [
+        "256",
+        "128",
+        "266",
+        "258"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q281",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 6 kg k ap deplase a 5 m/s?",
+      "options": [
+        "150 J",
+        "75 J",
+        "76 J",
+        "77 J"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q282",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Ki kouran panse ekonomik ki asosye ak Antoine de Montchrestien?",
+      "options": [
+        "mèkantilis",
+        "monetaris",
+        "neyoklasik",
+        "klasik"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q283",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 8 kg k ap deplase a 7 m/s?",
+      "options": [
+        "56 J",
+        "198 J",
+        "197 J",
+        "196 J"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q284",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Ki kouran panse ekonomik ki asosye ak François Quesnay?",
+      "options": [
+        "monetaris",
+        "neyoklasik",
+        "fizyokrat",
+        "klasik"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q285",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=7 ak rezon 3. Konbyen u8 ye?",
+      "options": [
+        "56",
+        "27",
+        "30",
+        "28"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q286",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"benzèn\"?",
+      "options": [
+        "C6H6",
+        "CH3OH",
+        "H2SO4",
+        "CH3CHO"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q287",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"kabid kalsyòm\"?",
+      "options": [
+        "H2SO4",
+        "CH4",
+        "CaC2",
+        "C2H2"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q288",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Nan istwa ak jeyografi, kisa \"mondyalizasyon\" ye?",
+      "options": [
+        "entèdepandans ekonomi ak sosyete atravè planèt la",
+        "premye kominote ewopeyèn pou chabon ak asye",
+        "lit sivil ak ame kont okipan an",
+        "Stalin mete tè yo ansanm anba kontwòl Leta"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q289",
+      "matiere": "Panyòl",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"Mañana ellos ___ temprano.\"",
+      "options": [
+        "saldrán",
+        "salieron",
+        "salgan",
+        "salían"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q290",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[8, 4], [1, 2]]?",
+      "options": [
+        "12",
+        "20",
+        "-12",
+        "14"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q291",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 300 a 309. Ki to kwasans lan?",
+      "options": [
+        "3%",
+        "2%",
+        "5%",
+        "9.5%"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q292",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kondansatè 12 µF chaje anba 19 V. Ki chaj li?",
+      "options": [
+        "227 µC",
+        "229 µC",
+        "228 µC",
+        "230 µC"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q293",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 230 + 0.9Yd. Konbyen konsomasyon an ye lè Yd = 4500?",
+      "options": [
+        "4280",
+        "4050",
+        "4290",
+        "4282"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q294",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki wòl \"parathòmòn\"?",
+      "options": [
+        "fè to sik nan san desann",
+        "règle metabolis debaz kò a",
+        "fè to kalsyòm nan san desann",
+        "fè to kalsyòm nan san monte"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q295",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon swit jeyometrik gen u1=3 ak rezon 3. Konbyen u6 ye?",
+      "options": [
+        "729",
+        "1458",
+        "364.5",
+        "728"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q296",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 4x² + 8x. Ki pant tanjant koub la nan x = 6?",
+      "options": [
+        "55",
+        "58",
+        "112",
+        "56"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q297",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "An ki lane sa a te pase: Dezyèm Gè Mondyal la fini?",
+      "options": [
+        "1918",
+        "1986",
+        "1937",
+        "1945"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q298",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkin ki gen 9 kabòn?",
+      "options": [
+        "C9H19",
+        "C9H16",
+        "C9H9",
+        "C9H20"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q299",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Si pwopansyon majinal pou konsome a se 0.75, ki miltiplikatè keynezyen an?",
+      "options": [
+        "5",
+        "1.333",
+        "8",
+        "4"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q300",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 8x dx ant 0 ak 4.",
+      "options": [
+        "74",
+        "63",
+        "65",
+        "64"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q301",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=220, I=120, G=70, X=120, M=100. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "630",
+        "440",
+        "431",
+        "430"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q302",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 3 boul wouj ak 9 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "1/12",
+        "9/12",
+        "4/12",
+        "3/12"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q303",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 12, 20, 28, 21, 7?",
+      "options": [
+        "20",
+        "10",
+        "19",
+        "30"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q304",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Ki mwayèn seri sa a: 4, 17, 20, 14, 5?",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "22"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q305",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"If people had clean water, they ___ healthier.\"",
+      "options": [
+        "are being",
+        "would be",
+        "was",
+        "will been"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q306",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: ansanm mo ki gen rapò ak yon menm tèm?",
+      "options": [
+        "konotasyon",
+        "derivasyon",
+        "chan leksikal",
+        "polisemi"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q307",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"eterozigòt\" ye?",
+      "options": [
+        "kopi enfòmasyon ADN an sou ARN mesaje",
+        "endividi ki gen de alèl diferan pou yon jèn",
+        "konstitisyon jenetik yon moun",
+        "dekonpozisyon glikojèn an glikoz"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q308",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kouran sinizoyidal gen entansite maksimòm 11√2 A. Ki entansite efikas li?",
+      "options": [
+        "21 A",
+        "22 A",
+        "10 A",
+        "11 A"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q309",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Kisa figi estil \"sinekdòk\" ye?",
+      "options": [
+        "egzajere yon reyalite pou frape lespri",
+        "ranplase yon mo pa yon lòt ki gen yon rapò lojik avè l",
+        "deziyen yon tout pa yon pati, oswa yon pati pa tout la",
+        "di kontrè sa moun nan panse pou moke"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q310",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkèn ki gen 8 kabòn? (C=12, H=1)",
+      "options": [
+        "110 g/mol",
+        "112 g/mol",
+        "113 g/mol",
+        "114 g/mol"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q311",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"kwasans ekonomik\" ye?",
+      "options": [
+        "mache ki gen kèk vandè pou anpil achtè",
+        "ogmantasyon dirab pwodiksyon an",
+        "tit ki reprezante yon kreyans sou yon antrepriz",
+        "endis ki konbine sante, edikasyon ak revni"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q312",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"asetilèn (etin)\"?",
+      "options": [
+        "CH3CHO",
+        "CaC2",
+        "C2H2",
+        "Al4C3"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q313",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 7 + 24i?",
+      "options": [
+        "50",
+        "12.5",
+        "25",
+        "26"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q314",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki tèm jeyoloji ki vle di: kouch wòch sedimantè?",
+      "options": [
+        "fosil",
+        "minerè",
+        "dawinis",
+        "strat"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q315",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 210 + 0.8Yd. Konbyen konsomasyon an ye lè Yd = 800?",
+      "options": [
+        "849",
+        "852",
+        "850",
+        "590"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q316",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 400 a 424. Ki to kwasans lan?",
+      "options": [
+        "6%",
+        "24.5%",
+        "8%",
+        "3%"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q317",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "De kondansatè 12 µF ak 24 µF an seri. Ki kapasite ekivalan an?",
+      "options": [
+        "10 µF",
+        "16 µF",
+        "8 µF",
+        "9 µF"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q318",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=2 ak rezon 3. Konbyen u12 ye?",
+      "options": [
+        "17.5",
+        "38",
+        "70",
+        "35"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q319",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Si pwopansyon majinal pou konsome a se 0.25, ki miltiplikatè keynezyen an?",
+      "options": [
+        "4",
+        "2.333",
+        "0.3333",
+        "1.333"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q320",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"anviwonman\" an panyòl?",
+      "options": [
+        "ciencia",
+        "medio ambiente",
+        "lejos",
+        "cuñada"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q321",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 18 kg k ap deplase a 10 m/s?",
+      "options": [
+        "902 J",
+        "900 J",
+        "450 J",
+        "1800 J"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q322",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 16 kg k ap deplase a 3 m/s?",
+      "options": [
+        "74 J",
+        "71 J",
+        "72 J",
+        "73 J"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q323",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "Kisa ki rive an 1918 nan istwa?",
+      "options": [
+        "Hitler vin chanselye Almay",
+        "Premye Gè Mondyal la fini",
+        "Revolisyon ris yo",
+        "Trete Wòm nan"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q324",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"pansperimi\" ye?",
+      "options": [
+        "teyori ki di lavi soti nan lespas",
+        "pati nan minerè a ki pa gen valè",
+        "fosil ki enfòme sou anviwonman kote wòch la te fòme",
+        "teyori ki di espès yo pa janm chanje"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q325",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 130 + 0.75Yd. Konbyen konsomasyon an ye lè Yd = 1400?",
+      "options": [
+        "1190",
+        "2360",
+        "1180",
+        "1182"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q326",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkin ki gen 2 kabòn? (C=12, H=1)",
+      "options": [
+        "25 g/mol",
+        "26 g/mol",
+        "28 g/mol",
+        "27 g/mol"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q327",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=2, rezon 5. Ki sòm 8 premye tèm yo?",
+      "options": [
+        "336",
+        "312",
+        "158",
+        "156"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q328",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 3x² + 9x. Ki pant tanjant koub la nan x = 6?",
+      "options": [
+        "162",
+        "45",
+        "55",
+        "44"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q329",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 2x^3. Konbyen f'(4) ye?",
+      "options": [
+        "95",
+        "96",
+        "97",
+        "48"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q330",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"bèlsè\" an panyòl?",
+      "options": [
+        "enfermedad",
+        "cuñada",
+        "deporte",
+        "suegro"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q331",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 50 + 0.85Yd. Konbyen konsomasyon an ye lè Yd = 2100?",
+      "options": [
+        "2050",
+        "3670",
+        "1845",
+        "1835"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q332",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan 25°C, ki pH yon solisyon asid fò monoprotonik ak konsantrasyon 10^-1 mol/L?",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "2"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q333",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 90 mH, kouran an varye a 19 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "11.71 V",
+        "3.42 V",
+        "3.71 V",
+        "1.71 V"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q334",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki inite SI pou flux mayetik?",
+      "options": [
+        "radyan pa segonn",
+        "weber",
+        "farad",
+        "watt"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q335",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: nouvèl politik ekonomik Lenin?",
+      "options": [
+        "rezistans",
+        "kolektivizasyon",
+        "NEP",
+        "CECA"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q336",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=5, rezon 5. Ki sòm 7 premye tèm yo?",
+      "options": [
+        "70",
+        "140",
+        "141",
+        "142"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q337",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki tèm jeyoloji ki vle di: fosil ki viv yon ti tan sou yon gwo teritwa e ki sèvi pou date?",
+      "options": [
+        "fosil estratigrafik",
+        "pansperimi",
+        "strat",
+        "minerè"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q338",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: sa ki souzantandi san yo pa di l klèman?",
+      "options": [
+        "polisemi",
+        "eksplisit",
+        "chan semantik",
+        "enplisit"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q339",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 3 elèv nan yon gwoup 5 (lòd pa konte)?",
+      "options": [
+        "9",
+        "12",
+        "11",
+        "10"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q340",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.25, konbyen PmS ye?",
+      "options": [
+        "0.25",
+        "0.75",
+        "1.25",
+        "-0.25"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q341",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"etan\"?",
+      "options": [
+        "CH4",
+        "CH3OH",
+        "C6H12O6",
+        "C2H6"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q342",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Yon Leta gen 290 milya rekèt ak 630 milya depans. Ki sòld bidjè a?",
+      "options": [
+        "+340 milya",
+        "+920 milya",
+        "-340 milya",
+        "-330 milya"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q343",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"diskou endirèk\" ye?",
+      "options": [
+        "rapòte pawòl yon moun egzakteman jan li di yo",
+        "sans anplis yon mo pran selon kontèks ak santiman",
+        "rapòte pawòl yon moun andedan fraz pa naratè a",
+        "ansanm sans yon menm mo kapab genyen"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q344",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an ohm?",
+      "options": [
+        "chaj elektrik",
+        "tansyon",
+        "rezistans",
+        "endiktans"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q345",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"eksplisit\" ye?",
+      "options": [
+        "sa ki souzantandi san yo pa di l klèman",
+        "nivo langaj yon moun chwazi selon sitiyasyon an",
+        "sa ki di klè e nèt",
+        "rapòte pawòl yon moun andedan fraz pa naratè a"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q346",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kondansatè 8 µF chaje anba 28 V. Ki chaj li?",
+      "options": [
+        "226 µC",
+        "112 µC",
+        "223 µC",
+        "224 µC"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q347",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[9, 2], [2, 5]]?",
+      "options": [
+        "41",
+        "40",
+        "43",
+        "82"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q348",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kouran sinizoyidal gen entansite maksimòm 13√2 A. Ki entansite efikas li?",
+      "options": [
+        "13 A",
+        "14 A",
+        "6.5 A",
+        "18.38 A"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q349",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 5x^4. Konbyen f'(1) ye?",
+      "options": [
+        "5",
+        "19",
+        "20",
+        "21"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q350",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 70 mH, kouran an varye a 32 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "2.24 V",
+        "4.48 V",
+        "3.24 V",
+        "1.24 V"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q351",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 400 a 436. Ki to kwasans lan?",
+      "options": [
+        "36.5%",
+        "9%",
+        "10%",
+        "4.5%"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q352",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=3 ak rezon 9. Konbyen u16 ye?",
+      "options": [
+        "139",
+        "138",
+        "147",
+        "276"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q353",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "Kisa ki rive an 1939 nan istwa?",
+      "options": [
+        "Dezyèm Gè Mondyal la kòmanse",
+        "fen okipasyon ameriken an Ayiti",
+        "masak Ayisyen sou lòd Trujillo",
+        "mouvman popilè ki ranvèse Lescot an Ayiti"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q354",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.2, konbyen PmS ye?",
+      "options": [
+        "0.8",
+        "0.4",
+        "2.8",
+        "1.8"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q355",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkèn ki gen 13 kabòn?",
+      "options": [
+        "C13H28",
+        "C13H26",
+        "C13H13",
+        "C13H24"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q356",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 8x² + 8x. Ki pant tanjant koub la nan x = 4?",
+      "options": [
+        "73",
+        "72",
+        "160",
+        "36"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q357",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "De kondansatè 20 µF ak 30 µF an paralèl. Ki kapasite ekivalan an?",
+      "options": [
+        "52 µF",
+        "49 µF",
+        "50 µF",
+        "51 µF"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q358",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"She said she ___ stressed.\"",
+      "options": [
+        "was",
+        "be",
+        "were being",
+        "been"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q359",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 3 m/s ak akselerasyon 3 m/s². Ki vitès li apre 6 s?",
+      "options": [
+        "23 m/s",
+        "31 m/s",
+        "21 m/s",
+        "20 m/s"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q360",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kondansatè 3 µF chaje anba 58 V. Ki chaj li?",
+      "options": [
+        "175 µC",
+        "176 µC",
+        "174 µC",
+        "348 µC"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q361",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[4, 9], [8, 6]]?",
+      "options": [
+        "-24",
+        "-48",
+        "48",
+        "-47"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q362",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"jenerasyon espontane\" ye?",
+      "options": [
+        "fosil ki viv yon ti tan sou yon gwo teritwa e ki sèvi pou date",
+        "ansyen teyori ki di lavi soti nan matyè ki pa vivan",
+        "fosil ki enfòme sou anviwonman kote wòch la te fòme",
+        "wòch ki gen mineral itil ase pou eksplwate"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q363",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki gwoup fonksyonèl ki karakterize asid kaboksilik yo?",
+      "options": [
+        "–OH sou yon kabòn satire",
+        "C=O ant de kabòn",
+        "–O– ant de chenn kabone",
+        "–COOH"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q364",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"stwomatolit\" ye?",
+      "options": [
+        "rès oswa tras yon èt vivan ansyen ki konsève nan wòch",
+        "teyori ki di lavi soti nan lespas",
+        "estrikti bakteri ansyen yo bati an kouch",
+        "yon kouch ki anba pi ansyen pase sa ki anlè l"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q365",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 2 elèv nan yon gwoup 6 (lòd pa konte)?",
+      "options": [
+        "7.5",
+        "15",
+        "30",
+        "16"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q366",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "An ki lane sa a te pase: Hitler vin chanselye Almay?",
+      "options": [
+        "1957",
+        "1918",
+        "1933",
+        "1937"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q367",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"It is the ___ clinic in town.\"",
+      "options": [
+        "best",
+        "better",
+        "goodest",
+        "most good"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q368",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Kisa ki karakterize \"drepanositoz\"?",
+      "options": [
+        "fòmil kwomozomik 45,X",
+        "emoglobin nòmal ki ranplase pa emoglobin S",
+        "pwoblèm koagilasyon ki lye ak kwomozòm X",
+        "difikilte pou distenge sèten koulè"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q369",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 3x² + 4x. Ki pant tanjant koub la nan x = 5?",
+      "options": [
+        "34",
+        "68",
+        "17",
+        "95"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q370",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki inite SI pou frekans?",
+      "options": [
+        "tesla",
+        "anpè",
+        "henry",
+        "hertz"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q371",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki lwa oswa aparèy ki koresponn ak: tout aksyon gen yon reyaksyon egal e opoze?",
+      "options": [
+        "twazyèm lwa Newton",
+        "rezonans RLC seri",
+        "dezyèm lwa Newton",
+        "lwa Lenz"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q372",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"kabid aliminyòm\"?",
+      "options": [
+        "C2H5OH",
+        "C2H2",
+        "C6H6",
+        "Al4C3"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q373",
+      "matiere": "Panyòl",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"Ojalá que ___ buen tiempo.\"",
+      "options": [
+        "hace",
+        "hacer",
+        "hará",
+        "haga"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q374",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 14x dx ant 0 ak 6.",
+      "options": [
+        "252",
+        "504",
+        "126",
+        "84"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q375",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "De kondansatè 20 µF ak 30 µF an seri. Ki kapasite ekivalan an?",
+      "options": [
+        "22 µF",
+        "50 µF",
+        "12 µF",
+        "11 µF"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q376",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"dezepay\" ye?",
+      "options": [
+        "endis ki konbine sante, edikasyon ak revni",
+        "demann total byen ak sèvis nan ekonomi an",
+        "rekèt Leta depase depans li",
+        "depans konsomasyon ki depase revni disponib"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q377",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 8x dx ant 0 ak 2.",
+      "options": [
+        "8",
+        "17",
+        "26",
+        "16"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q378",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki lwa oswa aparèy ki koresponn ak: fòs ant de chaj depann de valè yo ak distans yo?",
+      "options": [
+        "dezyèm lwa Newton",
+        "rezonans RLC seri",
+        "lwa Coulomb",
+        "twazyèm lwa Newton"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q379",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kouran sinizoyidal gen entansite maksimòm 3√2 A. Ki entansite efikas li?",
+      "options": [
+        "4.242 A",
+        "1.5 A",
+        "3 A",
+        "6 A"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q380",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki eleman ki gen wòl sa a: prepare kò a pou reyaji vit devan danje?",
+      "options": [
+        "tiwoksin",
+        "pwojestewòn",
+        "glikagon",
+        "adrenalin"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q381",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: politik Roosevelt pou konbat kriz ekonomik la?",
+      "options": [
+        "mondyalizasyon",
+        "rezistans",
+        "NEP",
+        "New Deal"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q382",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Ki mwayèn seri sa a: 20, 4, 15, 2, 4?",
+      "options": [
+        "10",
+        "18",
+        "9",
+        "4.5"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q383",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"disètasyon\" ye?",
+      "options": [
+        "jijman yon moun kenbe san prèv ase",
+        "etid règ rezònman ki valab",
+        "ekzèsis ki trete yon pwoblèm ak entwodiksyon, devlopman ak konklizyon",
+        "rechèch sajès atravè refleksyon rasyonèl"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q384",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"lejos\" vle di?",
+      "options": [
+        "lojman",
+        "lwen",
+        "granpè",
+        "bòpè"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q385",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 10 µF anmagazine anba 40 V?",
+      "options": [
+        "8001 µJ",
+        "8000 µJ",
+        "400 µJ",
+        "7999 µJ"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q386",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fanmi òganik ki gen gwoup –COO– ant de chenn kabone?",
+      "options": [
+        "sèton yo",
+        "aldeyid yo",
+        "estè yo",
+        "asid kaboksilik yo"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q387",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Nan istwa ak jeyografi, kisa \"Blitzkrieg\" ye?",
+      "options": [
+        "entèdepandans ekonomi ak sosyete atravè planèt la",
+        "Stalin mete tè yo ansanm anba kontwòl Leta",
+        "gè zeklè lame alman an",
+        "nouvèl politik ekonomik Lenin"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q388",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 18 kg k ap deplase a 11 m/s?",
+      "options": [
+        "1089 J",
+        "1088 J",
+        "198 J",
+        "1091 J"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q389",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Nan istwa ak jeyografi, kisa \"PAC\" ye?",
+      "options": [
+        "nouvèl politik ekonomik Lenin",
+        "politik agrikòl komen Inyon Ewopeyèn",
+        "gè zeklè lame alman an",
+        "lit sivil ak ame kont okipan an"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q390",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Kisa ki karakterize \"fab\"?",
+      "options": [
+        "resi fiksyon kout ak ti kantite pèsonaj, santre sou yon sèl entrig",
+        "tèks ki jwe ak ritm, son ak imaj, souvan an vè",
+        "resi envante ki gen mèvèy epi moun rakonte ak fòmil tankou Krik? Krak!",
+        "ti resi, souvan ak bèt, ki bay yon leson moral"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q391",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkin ki gen 8 kabòn?",
+      "options": [
+        "C8H8",
+        "C8H18",
+        "C8H17",
+        "C8H14"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q392",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Kisa \"balans Cotton\" di oswa fè?",
+      "options": [
+        "li pèmèt mezire valè yon chan mayetik inifòm",
+        "li detekte kouran ki fèb anpil",
+        "yon chan mayetik egzèse yon fòs sou yon kondiktè ki gen kouran",
+        "tansyon ak kouran an faz, epi LCω² = 1"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q393",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki inite SI pou chan elektrik?",
+      "options": [
+        "volt",
+        "anpè",
+        "tesla",
+        "volt pa mèt"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q394",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"malnitrisyon\" an anglè?",
+      "options": [
+        "charcoal",
+        "engineer",
+        "malnutrition",
+        "nurse"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q395",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 8 pitit, konbyen an teyori ki fenotip dominan?",
+      "options": [
+        "16",
+        "12",
+        "4",
+        "6"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q396",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"healthy\" vle di?",
+      "options": [
+        "sipò",
+        "an sante",
+        "malnitrisyon",
+        "enfimyè"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q397",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"kilti\" ye?",
+      "options": [
+        "etid règ rezònman ki valab",
+        "resi senbolik ki eksplike orijin bagay yo",
+        "refleksyon sou byen, mal ak fason pou moun aji",
+        "tout sa moun aprann ak kreye nan sosyete"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q398",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon sikui RL seri, R = 18 Ω ak Lω = 24 Ω. Ki enpedans li?",
+      "options": [
+        "60 Ω",
+        "29 Ω",
+        "30 Ω",
+        "15 Ω"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q399",
+      "matiere": "Filozofi",
+      "difficulte": "difisil",
+      "question": "Ki pansè yo asosye ak \"teyori Ide yo\"?",
+      "options": [
+        "Platon",
+        "Hobbes",
+        "Bachelard",
+        "Kant"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q400",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"He enjoys ___ social media.\"",
+      "options": [
+        "used",
+        "using",
+        "use",
+        "to using"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q401",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fanmi òganik ki gen gwoup –OH sou yon kabòn satire?",
+      "options": [
+        "etè-oksid yo",
+        "aldeyid yo",
+        "alkòl yo",
+        "amid yo"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q402",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"sipò\" an anglè?",
+      "options": [
+        "nurse",
+        "anxiety",
+        "blackout",
+        "support"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q403",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 3 µF anmagazine anba 180 V?",
+      "options": [
+        "540 µJ",
+        "48610 µJ",
+        "48600 µJ",
+        "48602 µJ"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q404",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 5 boul wouj ak 6 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "5/6",
+        "5/11",
+        "1/11",
+        "6/11"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q405",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 16 kg k ap deplase a 9 m/s?",
+      "options": [
+        "648 J",
+        "650 J",
+        "658 J",
+        "144 J"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q406",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Yon kondiktè 0.7 m ak 9 A pèpandikilè ak yon chan 0.1 T. Ki fòs Laplace la?",
+      "options": [
+        "0.315 N",
+        "0.63 N",
+        "1.63 N",
+        "1.26 N"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q407",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"garbage\" vle di?",
+      "options": [
+        "lapli ki tonbe",
+        "fatra",
+        "inondasyon",
+        "tan pase devan ekran"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q408",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"strat\" ye?",
+      "options": [
+        "wòch ki gen mineral itil ase pou eksplwate",
+        "yon kouch gen menm laj sou tout etandi li",
+        "kouch wòch sedimantè",
+        "yon kouch ki anba pi ansyen pase sa ki anlè l"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q409",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 16 kg a 20 m wotè?",
+      "options": [
+        "1600 J",
+        "3202 J",
+        "320 J",
+        "3200 J"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q410",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 80 mH, kouran an varye a 10 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "1.8 V",
+        "1.6 V",
+        "0.8 V",
+        "0.4 V"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q411",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[2, 6], [3, 7]]?",
+      "options": [
+        "-3",
+        "4",
+        "32",
+        "-4"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q412",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 9 kg a 10 m wotè?",
+      "options": [
+        "90 J",
+        "901 J",
+        "902 J",
+        "900 J"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q413",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kondansatè 13 µF chaje anba 20 V. Ki chaj li?",
+      "options": [
+        "270 µC",
+        "259 µC",
+        "260 µC",
+        "130 µC"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q414",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon kouran altènatif gen peryòd 25 ms. Ki frekans li?",
+      "options": [
+        "40 Hz",
+        "50 Hz",
+        "80 Hz",
+        "25 Hz"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q415",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"oligopòl\" ye?",
+      "options": [
+        "mache ki gen yon sèl vandè pou anpil achtè",
+        "mache ki gen kèk vandè pou anpil achtè",
+        "valè pwodiksyon final sou teritwa yon peyi pandan yon peryòd",
+        "depans Leta depase rekèt li"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q416",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 17 m/s ak akselerasyon 1 m/s². Ki vitès li apre 5 s?",
+      "options": [
+        "22 m/s",
+        "44 m/s",
+        "11 m/s",
+        "24 m/s"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q417",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkèn ki gen 8 kabòn?",
+      "options": [
+        "C8H18",
+        "C8H8",
+        "C8H14",
+        "C8H16"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q418",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki limit (60x + 1)/(2x - 3) lè x ale nan +∞?",
+      "options": [
+        "15",
+        "40",
+        "29",
+        "30"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q419",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki eleman ki gen wòl sa a: devlope karaktè seksyèl gason?",
+      "options": [
+        "pwojestewòn",
+        "adrenalin",
+        "ensilin",
+        "testostewòn"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q420",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki limit (76x + 1)/(4x - 3) lè x ale nan +∞?",
+      "options": [
+        "9.5",
+        "19",
+        "18",
+        "76"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q421",
+      "matiere": "Filozofi",
+      "difficulte": "difisil",
+      "question": "Ki pansè yo asosye ak \"obstak epistemolojik\"?",
+      "options": [
+        "Aristòt",
+        "Bachelard",
+        "Auguste Comte",
+        "Hobbes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q422",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Yon kondiktè 0.2 m ak 7 A pèpandikilè ak yon chan 0.3 T. Ki fòs Laplace la?",
+      "options": [
+        "10.42 N",
+        "0.42 N",
+        "-0.58 N",
+        "0.21 N"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q423",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon sikui RL seri, R = 12 Ω ak Lω = 16 Ω. Ki enpedans li?",
+      "options": [
+        "30 Ω",
+        "20 Ω",
+        "10 Ω",
+        "40 Ω"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q424",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan gramè, ki wòl \"non\"?",
+      "options": [
+        "bay yon kalite oswa yon karakteristik sou yon non",
+        "nonmen yon moun, yon bèt, yon bagay oswa yon lide",
+        "lye de mo, de gwoup mo oswa de pwopozisyon",
+        "ranplase yon non oswa yon gwoup nominal"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q425",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki inite SI pou chan mayetik?",
+      "options": [
+        "volt",
+        "coulomb",
+        "tesla",
+        "newton"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q426",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "C = 270 + 0.7Yd. Konbyen konsomasyon an ye lè Yd = 2400?",
+      "options": [
+        "975",
+        "1680",
+        "1951",
+        "1950"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q427",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"abuelo\" vle di?",
+      "options": [
+        "sante",
+        "bèlsè",
+        "anviwonman",
+        "granpè"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q428",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Ki mwayèn seri sa a: 6, 5, 20, 5, 4?",
+      "options": [
+        "7",
+        "9",
+        "4",
+        "8"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q429",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 8 kg k ap deplase a 2 m/s?",
+      "options": [
+        "16 J",
+        "32 J",
+        "15 J",
+        "18 J"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q430",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ekonomik ki vle di: rekèt Leta depase depans li?",
+      "options": [
+        "epay",
+        "eksedan bidjetè",
+        "IDH",
+        "demann agrege"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q431",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon kouran altènatif gen peryòd 4 ms. Ki frekans li?",
+      "options": [
+        "249 Hz",
+        "251 Hz",
+        "250 Hz",
+        "252 Hz"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q432",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"lwen\" an panyòl?",
+      "options": [
+        "cocina",
+        "hermoso",
+        "abuelo",
+        "lejos"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q433",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[8, 8], [1, 1]]?",
+      "options": [
+        "10",
+        "0",
+        "16",
+        "2"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q434",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki medyàn seri sa a: 11, 29, 12, 1, 9?",
+      "options": [
+        "11",
+        "12",
+        "21",
+        "5.5"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q435",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=9, rezon 6. Ki sòm 8 premye tèm yo?",
+      "options": [
+        "239",
+        "456",
+        "240",
+        "250"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q436",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"prensip sipèpozisyon\" ye?",
+      "options": [
+        "estrikti bakteri ansyen yo bati an kouch",
+        "wòch ki gen mineral itil ase pou eksplwate",
+        "yon kouch ki anba pi ansyen pase sa ki anlè l",
+        "yon evènman ki koupe yon kouch vin apre kouch la"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q437",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki tèm ki vle di: izomè ki diferan pa repatisyon kabòn bò kote gwoup fonksyonèl la?",
+      "options": [
+        "idwojenasyon",
+        "polimerizasyon",
+        "metameri",
+        "adisyon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q438",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 6x² + 5x. Ki pant tanjant koub la nan x = 3?",
+      "options": [
+        "40",
+        "51",
+        "82",
+        "41"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q439",
+      "matiere": "Filozofi",
+      "difficulte": "difisil",
+      "question": "Ki pansè yo asosye ak \"psikanaliz ak enkonsyan\"?",
+      "options": [
+        "Kant",
+        "Hobbes",
+        "Freud",
+        "Rousseau"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q440",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"lapli ki tonbe\" an anglè?",
+      "options": [
+        "rainfall",
+        "garbage",
+        "healthy",
+        "drought"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q441",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: reyaksyon otomatik yon moun aprann?",
+      "options": [
+        "reflèks akèri",
+        "omozigòt",
+        "tradiksyon",
+        "newòn"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q442",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"filozofi\" ye?",
+      "options": [
+        "ekzèsis ki trete yon pwoblèm ak entwodiksyon, devlopman ak konklizyon",
+        "rechèch sajès atravè refleksyon rasyonèl",
+        "sa ki la san entèvansyon moun",
+        "etid kritik syans ak konesans syantifik"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q443",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"verite\" ye?",
+      "options": [
+        "rechèch sajès atravè refleksyon rasyonèl",
+        "etid règ rezònman ki valab",
+        "akò ant sa moun di ak sa ki reyèl",
+        "ekzèsis ki trete yon pwoblèm ak entwodiksyon, devlopman ak konklizyon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q444",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=10, rezon 4. Ki sòm 7 premye tèm yo?",
+      "options": [
+        "155",
+        "266",
+        "154",
+        "156"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q445",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki tèm ki vle di: atòm ki ajoute sou yon lyezon miltip?",
+      "options": [
+        "metameri",
+        "adisyon",
+        "oksidasyon",
+        "sibstitisyon"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q446",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"You ___ see a doctor.\"",
+      "options": [
+        "shoulding",
+        "should to",
+        "shoulds",
+        "should"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q447",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"enkonsyan\" ye?",
+      "options": [
+        "akò ant sa moun di ak sa ki reyèl",
+        "pati lespri a ki chape anba konsyans",
+        "etid kritik syans ak konesans syantifik",
+        "jijman yon moun kenbe san prèv ase"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q448",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan gramè, ki wòl \"adjektif\"?",
+      "options": [
+        "modifye sans yon vèb, yon adjektif oswa yon lòt advèb",
+        "bay yon kalite oswa yon karakteristik sou yon non",
+        "nonmen yon moun, yon bèt, yon bagay oswa yon lide",
+        "mete yon eleman an rapò ak yon lòt andedan fraz la"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q449",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki non yo bay: mank pigman melanin?",
+      "options": [
+        "drepanositoz",
+        "sendwòm Klinefelter",
+        "emofili",
+        "albinis"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q450",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"asid silfirik\"?",
+      "options": [
+        "CH3COCH3",
+        "C2H4",
+        "CH3COOH",
+        "H2SO4"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q451",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki non yo bay: pèt yon moso materyèl jenetik?",
+      "options": [
+        "drepanositoz",
+        "sibstitisyon",
+        "delesyon",
+        "emofili"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q452",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"___ it was raining, we planted the trees.\"",
+      "options": [
+        "Because of",
+        "Although",
+        "However of",
+        "Despite"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q453",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 5x^3. Konbyen f'(3) ye?",
+      "options": [
+        "136",
+        "134",
+        "270",
+        "135"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q454",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon kapital 1000 goud plase ak enterè senp 2% pa an pandan 3 an. Konbyen enterè sa bay?",
+      "options": [
+        "60 goud",
+        "120 goud",
+        "62 goud",
+        "61 goud"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q455",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan chimi òganik, kisa \"dezidratasyon\" ye?",
+      "options": [
+        "konpoze ki gen menm fòmil brit men estrikti diferan",
+        "izomè ki diferan pa repatisyon kabòn bò kote gwoup fonksyonèl la",
+        "reyaksyon ki retire dlo nan yon molekil",
+        "yon atòm nan molekil la ranplase pa yon lòt"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q456",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki tèm ki vle di: reyaksyon ki retire dlo nan yon molekil?",
+      "options": [
+        "dezidratasyon",
+        "rediksyon",
+        "totomeri",
+        "metameri"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q457",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=2 ak rezon 5. Konbyen u21 ye?",
+      "options": [
+        "102",
+        "112",
+        "51",
+        "103"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q458",
+      "matiere": "Syans Lavi",
+      "difficulte": "fasi",
+      "question": "Ki maladi oswa pwoblèm mank \"vitamin K\" bay?",
+      "options": [
+        "pwoblèm koagilasyon san",
+        "anemi megaloblastik",
+        "kseroftalmi",
+        "eskòbi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q459",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil H2SO4?",
+      "options": [
+        "kabid aliminyòm",
+        "asid silfirik",
+        "etilèn (etèn)",
+        "glikoz"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q460",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"konpozisyon\" ye?",
+      "options": [
+        "fòme yon mo ak de oswa plizyè mo ki gen sans pa yo",
+        "sans debaz yon mo jan diksyonè bay li",
+        "ansanm sans yon menm mo kapab genyen",
+        "sans anplis yon mo pran selon kontèks ak santiman"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q461",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Kisa \"premye lwa Newton\" di oswa fè?",
+      "options": [
+        "li pèmèt mezire valè yon chan mayetik inifòm",
+        "san fòs rezilta, yon kò rete an repo oswa an mouvman dwat inifòm",
+        "tout aksyon gen yon reyaksyon egal e opoze",
+        "li detekte kouran ki fèb anpil"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q462",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkin ki gen 13 kabòn? (C=12, H=1)",
+      "options": [
+        "180 g/mol",
+        "169 g/mol",
+        "360 g/mol",
+        "190 g/mol"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q463",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"kizin\" an panyòl?",
+      "options": [
+        "deporte",
+        "cocina",
+        "playa",
+        "abuelo"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q464",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=15 ak rezon 7. Konbyen u16 ye?",
+      "options": [
+        "121",
+        "127",
+        "122",
+        "120"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q465",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "De kondansatè 10 µF ak 15 µF an paralèl. Ki kapasite ekivalan an?",
+      "options": [
+        "26 µF",
+        "6 µF",
+        "25 µF",
+        "24 µF"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q466",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"sobrino\" vle di?",
+      "options": [
+        "kizin",
+        "lwen",
+        "anviwonman",
+        "neve"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q467",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 3 boul wouj ak 2 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "1/5",
+        "3/5",
+        "4/5",
+        "3/2"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q468",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 6x dx ant 0 ak 6.",
+      "options": [
+        "109",
+        "108",
+        "107",
+        "54"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q469",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki pati reyèl pwodwi (5 + 2i)(1 + i)?",
+      "options": [
+        "6",
+        "3",
+        "7",
+        "5"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q470",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 10 m/s ak akselerasyon 1 m/s². Ki vitès li apre 8 s?",
+      "options": [
+        "18 m/s",
+        "9 m/s",
+        "20 m/s",
+        "36 m/s"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q471",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kondansatè 11 µF chaje anba 40 V. Ki chaj li?",
+      "options": [
+        "440 µC",
+        "220 µC",
+        "441 µC",
+        "439 µC"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q472",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ekonomik ki vle di: echanj byen kont byen san lajan?",
+      "options": [
+        "PIB",
+        "kwasans ekonomik",
+        "defisi bidjetè",
+        "twòk"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q473",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 3 kg a 18 m wotè?",
+      "options": [
+        "54 J",
+        "540 J",
+        "270 J",
+        "542 J"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q474",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki non chimik minerè ki gen fòmil ZnS la?",
+      "options": [
+        "oksid kwiv (kiprit)",
+        "disilfid fè (pirit)",
+        "silfid zenk (blend)",
+        "kabonat fè (siderit)"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q475",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkin ki gen 14 kabòn?",
+      "options": [
+        "C14H29",
+        "C14H26",
+        "C14H14",
+        "C14H28"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q476",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"tradiksyon\" ye?",
+      "options": [
+        "antikò plasmosit yo pwodui",
+        "selil nè ki transmèt mesaj nève",
+        "fabrikasyon pwoteyin apati ARN mesaje",
+        "endividi ki gen de alèl idantik pou yon jèn"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q477",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 76 pitit, konbyen an teyori ki fenotip resesif?",
+      "options": [
+        "29",
+        "19",
+        "9.5",
+        "76"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q478",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 27 Ω gen yon kouran 10 A. Ki tansyon nan bòn li?",
+      "options": [
+        "270 V",
+        "269 V",
+        "271 V",
+        "135 V"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q479",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki tèm ki vle di: yon atòm nan molekil la ranplase pa yon lòt?",
+      "options": [
+        "metameri",
+        "sibstitisyon",
+        "adisyon",
+        "rediksyon"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q480",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"dlo egou\" an anglè?",
+      "options": [
+        "engineer",
+        "sewage",
+        "screen time",
+        "healthy"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q481",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"sewage\" vle di?",
+      "options": [
+        "lapli ki tonbe",
+        "an sante",
+        "sipò",
+        "dlo egou"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q482",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 8x^2. Konbyen f'(4) ye?",
+      "options": [
+        "128",
+        "74",
+        "64",
+        "63"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q483",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki pati reyèl pwodwi (5 + 9i)(1 + i)?",
+      "options": [
+        "-4",
+        "-3",
+        "5",
+        "-5"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q484",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Kisa \"premye lwa Kepler\" di oswa fè?",
+      "options": [
+        "planèt yo swiv yon elips ak solèy la nan yon fwaye",
+        "li chanje valè yon tansyon altènatif",
+        "san fòs rezilta, yon kò rete an repo oswa an mouvman dwat inifòm",
+        "kouran endui a opoze ak kòz ki fè l parèt"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q485",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 6 + 8i?",
+      "options": [
+        "20",
+        "10",
+        "9",
+        "11"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q486",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki otè ki ekri \"Cric? Crac! (Krik? Krak!)\"?",
+      "options": [
+        "Emmanuel Eugène",
+        "Jacques Roumain",
+        "Frankétienne",
+        "Georges Sylvain"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q487",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.9, konbyen PmS ye?",
+      "options": [
+        "0.05",
+        "0.9",
+        "0.1",
+        "1.1"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q488",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 20 m/s ak akselerasyon 3 m/s². Ki vitès li apre 10 s?",
+      "options": [
+        "52 m/s",
+        "49 m/s",
+        "50 m/s",
+        "60 m/s"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q489",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon sikui RL seri, R = 6 Ω ak Lω = 8 Ω. Ki enpedans li?",
+      "options": [
+        "9 Ω",
+        "10 Ω",
+        "5 Ω",
+        "11 Ω"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q490",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil \"metan\"?",
+      "options": [
+        "C2H4",
+        "CH4",
+        "CaC2",
+        "C6H6"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q491",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Nan yon bobin 30 mH, kouran an varye a 25 A/s. Ki valè absoli f.é.m. oto-endui a?",
+      "options": [
+        "0.75 V",
+        "10.75 V",
+        "0.375 V",
+        "-0.25 V"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q492",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.95, konbyen PmS ye?",
+      "options": [
+        "2.05",
+        "0.95",
+        "1.05",
+        "0.05"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q493",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki inite SI pou tansyon?",
+      "options": [
+        "hertz",
+        "joul",
+        "volt",
+        "anpè"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q494",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fanmi òganik ki gen gwoup C=O ant de kabòn?",
+      "options": [
+        "asid kaboksilik yo",
+        "sèton yo",
+        "estè yo",
+        "amid yo"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q495",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 9 µF anmagazine anba 170 V?",
+      "options": [
+        "130052 µJ",
+        "130050 µJ",
+        "130051 µJ",
+        "130060 µJ"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q496",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan chimi òganik, kisa \"izomè\" ye?",
+      "options": [
+        "konpoze ki gen menm fòmil brit men estrikti diferan",
+        "anpil ti molekil ki asanble pou fè yon gwo molekil",
+        "reyaksyon ki ajoute dihydwojèn",
+        "ekilib ant de izomè pa deplasman yon atòm idwojèn"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q497",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: ansanm sans yon menm mo kapab genyen?",
+      "options": [
+        "rejis langaj",
+        "modalizasyon",
+        "chan semantik",
+        "denotasyon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q498",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"bèl\" an panyòl?",
+      "options": [
+        "lejos",
+        "hermoso",
+        "suegro",
+        "enfermedad"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q499",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"inondasyon\" an anglè?",
+      "options": [
+        "flood",
+        "soil",
+        "sewage",
+        "blackout"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q500",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "An ki lane sa a te pase: Premye Gè Mondyal la fini?",
+      "options": [
+        "1918",
+        "1986",
+        "1934",
+        "1929"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q501",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkàn ki gen 11 kabòn?",
+      "options": [
+        "C11H23",
+        "C11H20",
+        "C11H11",
+        "C11H24"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q502",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Kalkile entegral 8x dx ant 0 ak 3.",
+      "options": [
+        "36",
+        "18",
+        "37",
+        "46"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q503",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an hertz?",
+      "options": [
+        "pilsasyon",
+        "entansite kouran",
+        "frekans",
+        "kapasite yon kondansatè"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q504",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "Nan ekonomi, kisa \"eksedan bidjetè\" ye?",
+      "options": [
+        "monte jeneral ak dirab pri yo",
+        "rekèt Leta depase depans li",
+        "mache ki gen yon sèl vandè pou anpil achtè",
+        "antant ant antrepriz pou limite konkirans"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q505",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Kisa ki karakterize \"tèks agimantatif\"?",
+      "options": [
+        "tèks ki fè moun konprann kijan oswa poukisa yon bagay",
+        "tèks ki defann yon pozisyon ak prèv pou konvenk",
+        "ti resi, souvan ak bèt, ki bay yon leson moral",
+        "resi fiksyon kout ak ti kantite pèsonaj, santre sou yon sèl entrig"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q506",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "De kondansatè 9 µF ak 18 µF an paralèl. Ki kapasite ekivalan an?",
+      "options": [
+        "27 µF",
+        "28 µF",
+        "29 µF",
+        "6 µF"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q507",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki eleman ki gen wòl sa a: règle metabolis debaz kò a?",
+      "options": [
+        "parathòmòn",
+        "adrenalin",
+        "kalsitonin",
+        "tiwoksin"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q508",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"nati\" ye?",
+      "options": [
+        "rechèch sajès atravè refleksyon rasyonèl",
+        "refleksyon sou byen, mal ak fason pou moun aji",
+        "sa ki la san entèvansyon moun",
+        "tout sa moun aprann ak kreye nan sosyete"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q509",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"minerè\" ye?",
+      "options": [
+        "teyori ki di espès yo pa janm chanje",
+        "ansyen teyori ki di lavi soti nan matyè ki pa vivan",
+        "yon evènman ki koupe yon kouch vin apre kouch la",
+        "wòch ki gen mineral itil ase pou eksplwate"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q510",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 20 m/s ak akselerasyon 4 m/s². Ki vitès li apre 11 s?",
+      "options": [
+        "65 m/s",
+        "32 m/s",
+        "128 m/s",
+        "64 m/s"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q511",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki figi estil ki koresponn ak: mete de lide opoze youn bò kot lòt?",
+      "options": [
+        "konparezon",
+        "oksimò",
+        "antitèz",
+        "anafò"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q512",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Ki kouran panse ekonomik ki asosye ak Alfred Marshall?",
+      "options": [
+        "keynezyen",
+        "monetaris",
+        "neyoklasik",
+        "maksis"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q513",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon swit jeyometrik gen u1=3 ak rezon 2. Konbyen u3 ye?",
+      "options": [
+        "13",
+        "6",
+        "22",
+        "12"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q514",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 18 kg a 3 m wotè?",
+      "options": [
+        "1080 J",
+        "539 J",
+        "270 J",
+        "540 J"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q515",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kisa mo panyòl \"enfermedad\" vle di?",
+      "options": [
+        "lojman",
+        "plaj",
+        "sante",
+        "maladi"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q516",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fanmi òganik ki gen gwoup –COOH?",
+      "options": [
+        "asid kaboksilik yo",
+        "estè yo",
+        "aldeyid yo",
+        "alkòl yo"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q517",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Yon kondiktè 0.4 m ak 8 A pèpandikilè ak yon chan 0.7 T. Ki fòs Laplace la?",
+      "options": [
+        "4.48 N",
+        "1.12 N",
+        "3.24 N",
+        "2.24 N"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q518",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon rezistans 21 Ω gen yon kouran 2 A. Ki tansyon nan bòn li?",
+      "options": [
+        "44 V",
+        "41 V",
+        "84 V",
+        "42 V"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q519",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon swit aritmetik gen u1=13 ak rezon 2. Konbyen u13 ye?",
+      "options": [
+        "47",
+        "18.5",
+        "38",
+        "37"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q520",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon mobil gen vitès inisyal 2 m/s ak akselerasyon 1 m/s². Ki vitès li apre 11 s?",
+      "options": [
+        "15 m/s",
+        "11 m/s",
+        "23 m/s",
+        "13 m/s"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q521",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki wòl \"glikagon\"?",
+      "options": [
+        "prepare matris la pou yon gwosès",
+        "fè to kalsyòm nan san desann",
+        "fè to sik nan san monte",
+        "prepare kò a pou reyaji vit devan danje"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q522",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 2 kg k ap deplase a 5 m/s?",
+      "options": [
+        "12.5 J",
+        "27 J",
+        "10 J",
+        "25 J"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q523",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkàn ki gen 12 kabòn?",
+      "options": [
+        "C12H12",
+        "C12H22",
+        "C12H26",
+        "C12H24"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q524",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan syans latè, kisa \"prensip rekoupman\" ye?",
+      "options": [
+        "fosil ki viv yon ti tan sou yon gwo teritwa e ki sèvi pou date",
+        "ansyen teyori ki di lavi soti nan matyè ki pa vivan",
+        "yon evènman ki koupe yon kouch vin apre kouch la",
+        "rès oswa tras yon èt vivan ansyen ki konsève nan wòch"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q525",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "De kondansatè 5 µF ak 20 µF an paralèl. Ki kapasite ekivalan an?",
+      "options": [
+        "24 µF",
+        "4 µF",
+        "50 µF",
+        "25 µF"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q526",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"engineer\" vle di?",
+      "options": [
+        "enjenyè",
+        "an sante",
+        "lapli ki tonbe",
+        "sechrès"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q527",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki figi estil ki koresponn ak: di kontrè sa moun nan panse pou moke?",
+      "options": [
+        "anafò",
+        "eufemis",
+        "iwoni",
+        "metafò"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q528",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"neoglikojenèz\" ye?",
+      "options": [
+        "fabrikasyon glikoz apati sibstans ki pa glisid",
+        "dekonpozisyon glikojèn an glikoz",
+        "konstitisyon jenetik yon moun",
+        "karaktè yon moun ki parèt"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q529",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Yon kouran altènatif gen peryòd 40 ms. Ki frekans li?",
+      "options": [
+        "25 Hz",
+        "35 Hz",
+        "26 Hz",
+        "50 Hz"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q530",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Si PmC = 0.75, konbyen PmS ye?",
+      "options": [
+        "1.25",
+        "0.75",
+        "0.25",
+        "1.75"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q531",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"clinic\" vle di?",
+      "options": [
+        "klinik",
+        "panno solè",
+        "tè (pou plante)",
+        "malnitrisyon"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q532",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=6, rezon 2. Ki sòm 10 premye tèm yo?",
+      "options": [
+        "151",
+        "150",
+        "75",
+        "152"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q533",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Kisa ki karakterize \"tèks eksplikatif\"?",
+      "options": [
+        "ti resi, souvan ak bèt, ki bay yon leson moral",
+        "resi kout moun rakonte ak imè, ki soti nan lavi toulejou",
+        "tèks ki jwe ak ritm, son ak imaj, souvan an vè",
+        "tèks ki fè moun konprann kijan oswa poukisa yon bagay"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q534",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Yon kondiktè 0.8 m ak 3 A pèpandikilè ak yon chan 0.6 T. Ki fòs Laplace la?",
+      "options": [
+        "0.44 N",
+        "1.44 N",
+        "2.88 N",
+        "0.72 N"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q535",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki enèji sinetik yon kò 18 kg k ap deplase a 5 m/s?",
+      "options": [
+        "90 J",
+        "225 J",
+        "235 J",
+        "224 J"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q536",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Kisa ki karakterize \"adisyon (ensèsyon)\"?",
+      "options": [
+        "twa kwomozòm 21 (trizomi 21)",
+        "ranplasman yon nikleyotid pa yon lòt",
+        "ajoute youn oswa plizyè nikleyotid",
+        "fòmil kwomozomik 47,XXY"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q537",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 7 boul wouj ak 12 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "7/19",
+        "7/12",
+        "12/19",
+        "8/19"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q538",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "Kisa ki rive an 1914 nan istwa?",
+      "options": [
+        "Premye Gè Mondyal la kòmanse",
+        "Premye Gè Mondyal la fini",
+        "Revolisyon ris yo",
+        "Dezyèm Gè Mondyal la fini"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q539",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an anpè?",
+      "options": [
+        "entansite kouran",
+        "frekans",
+        "chan mayetik",
+        "kapasite yon kondansatè"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q540",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 3 boul wouj ak 8 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "1/11",
+        "8/11",
+        "3/8",
+        "3/11"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q541",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki jan tèks ki gen karakteristik sa a: tèks ki fè moun konprann kijan oswa poukisa yon bagay?",
+      "options": [
+        "tèks agimantatif",
+        "woman",
+        "tèks eksplikatif",
+        "lodyans"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q542",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 6 µF anmagazine anba 40 V?",
+      "options": [
+        "4799 µJ",
+        "4800 µJ",
+        "240 µJ",
+        "4801 µJ"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q543",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil HNO3?",
+      "options": [
+        "asid nitrik",
+        "metanòl",
+        "kabid kalsyòm",
+        "etan"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q544",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"polisemi\" ye?",
+      "options": [
+        "sans anplis yon mo pran selon kontèks ak santiman",
+        "nivo langaj yon moun chwazi selon sitiyasyon an",
+        "fòme yon mo ak de oswa plizyè mo ki gen sans pa yo",
+        "lefèt yon mo gen plizyè sans"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q545",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan gramè, ki wòl \"pwonon\"?",
+      "options": [
+        "bay yon kalite oswa yon karakteristik sou yon non",
+        "eksprime yon emosyon sibit ak yon mo izole",
+        "ranplase yon non oswa yon gwoup nominal",
+        "modifye sans yon vèb, yon adjektif oswa yon lòt advèb"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q546",
+      "matiere": "Ekonomi",
+      "difficulte": "nòmal",
+      "question": "PIB reyèl la pase de 200 a 214. Ki to kwasans lan?",
+      "options": [
+        "6%",
+        "8%",
+        "14.5%",
+        "7%"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q547",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 3 elèv nan yon gwoup 11 (lòd pa konte)?",
+      "options": [
+        "166",
+        "990",
+        "165",
+        "82.5"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q548",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkàn ki gen 2 kabòn?",
+      "options": [
+        "C2H5",
+        "C2H2",
+        "C2H4",
+        "C2H6"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q549",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Ki enèji yon kondansatè 8 µF anmagazine anba 100 V?",
+      "options": [
+        "40000 µJ",
+        "40010 µJ",
+        "80000 µJ",
+        "800 µJ"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q550",
+      "matiere": "Filozofi",
+      "difficulte": "difisil",
+      "question": "Ki pansè yo asosye ak \"leta lanati kòm gè tout moun kont tout moun\"?",
+      "options": [
+        "Kant",
+        "Bachelard",
+        "Aristòt",
+        "Hobbes"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q551",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki eleman ki gen wòl sa a: fè to kalsyòm nan san monte?",
+      "options": [
+        "adrenalin",
+        "glikagon",
+        "pwolaktin",
+        "parathòmòn"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q552",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Nan filozofi, kisa \"etik\" ye?",
+      "options": [
+        "pati lespri a ki chape anba konsyans",
+        "refleksyon sou byen, mal ak fason pou moun aji",
+        "akò ant sa moun di ak sa ki reyèl",
+        "tout sa moun aprann ak kreye nan sosyete"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q553",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: entèdepandans ekonomi ak sosyete atravè planèt la?",
+      "options": [
+        "mondyalizasyon",
+        "kolektivizasyon",
+        "Blitzkrieg",
+        "totalitaris"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q554",
+      "matiere": "Panyòl",
+      "difficulte": "fasi",
+      "question": "Kijan yo di \"sante\" an panyòl?",
+      "options": [
+        "ciencia",
+        "abuelo",
+        "cuñada",
+        "salud"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q555",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "Ki kouran panse ekonomik ki asosye ak Adam Smith?",
+      "options": [
+        "mèkantilis",
+        "fizyokrat",
+        "klasik",
+        "maksis"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q556",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan 25°C, ki pH yon solisyon baz fò monobazik ak konsantrasyon 10^-1 mol/L?",
+      "options": [
+        "6.5",
+        "13",
+        "23",
+        "15"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q557",
+      "matiere": "Fizik",
+      "difficulte": "fasi",
+      "question": "Pran g = 10 m/s². Ki enèji potansyèl yon kò 11 kg a 11 m wotè?",
+      "options": [
+        "121 J",
+        "1212 J",
+        "1210 J",
+        "1220 J"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q558",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Yon Leta gen 880 milya rekèt ak 180 milya depans. Ki sòld bidjè a?",
+      "options": [
+        "+710 milya",
+        "+1060 milya",
+        "-700 milya",
+        "+700 milya"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q559",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkin ki gen 3 kabòn?",
+      "options": [
+        "C3H7",
+        "C3H4",
+        "C3H8",
+        "C3H6"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q560",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan 25°C, ki pH yon solisyon asid fò monoprotonik ak konsantrasyon 10^-6 mol/L?",
+      "options": [
+        "6",
+        "16",
+        "12",
+        "3"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q561",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan etid lang, kisa \"denotasyon\" ye?",
+      "options": [
+        "sans debaz yon mo jan diksyonè bay li",
+        "ansanm sans yon menm mo kapab genyen",
+        "rapòte pawòl yon moun egzakteman jan li di yo",
+        "fòme yon mo ak de oswa plizyè mo ki gen sans pa yo"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q562",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki tèm jeyoloji ki vle di: yon kouch gen menm laj sou tout etandi li?",
+      "options": [
+        "prensip sipèpozisyon",
+        "fiksis",
+        "minerè",
+        "prensip kontinyite"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q563",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kondansatè 14 µF chaje anba 34 V. Ki chaj li?",
+      "options": [
+        "475 µC",
+        "477 µC",
+        "476 µC",
+        "952 µC"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q564",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon swit jeyometrik gen u1=6 ak rezon 2. Konbyen u4 ye?",
+      "options": [
+        "47",
+        "58",
+        "48",
+        "96"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q565",
+      "matiere": "Ekonomi",
+      "difficulte": "difisil",
+      "question": "C=430, I=120, G=140, X=40, M=120. Konbyen PIB la ye selon metòd depans?",
+      "options": [
+        "850",
+        "610",
+        "612",
+        "620"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q566",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki fòmil brit yon alkàn ki gen 3 kabòn?",
+      "options": [
+        "C3H8",
+        "C3H7",
+        "C3H6",
+        "C3H4"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q567",
+      "matiere": "Anglè",
+      "difficulte": "nòmal",
+      "question": "Chwazi bon repons lan: \"The man ___ planted this tree is my uncle.\"",
+      "options": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q568",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Ki nosyon filozofik ki vle di: etid règ rezònman ki valab?",
+      "options": [
+        "filozofi",
+        "enkonsyan",
+        "verite",
+        "lojik"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q569",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Nan kwazman Aa × Aa, sou 140 pitit, konbyen an teyori ki eterozigòt?",
+      "options": [
+        "105",
+        "70",
+        "71",
+        "35"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q570",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[5, 9], [3, 3]]?",
+      "options": [
+        "-2",
+        "-12",
+        "-13",
+        "-11"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q571",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Nan gramè, ki wòl \"advèb\"?",
+      "options": [
+        "lye de mo, de gwoup mo oswa de pwopozisyon",
+        "eksprime yon aksyon oswa yon eta",
+        "modifye sans yon vèb, yon adjektif oswa yon lòt advèb",
+        "bay yon kalite oswa yon karakteristik sou yon non"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q572",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Ki grandè fizik yo mezire an tesla?",
+      "options": [
+        "rezistans",
+        "fòs",
+        "pisans",
+        "chan mayetik"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q573",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Ki figi estil ki koresponn ak: rapwoche de eleman ak yon mo konparatif?",
+      "options": [
+        "ipèbòl",
+        "konparezon",
+        "pèsonifikasyon",
+        "oksimò"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q574",
+      "matiere": "Chimik",
+      "difficulte": "nòmal",
+      "question": "Ki konpoze ki gen fòmil C2H6?",
+      "options": [
+        "etanal",
+        "glikoz",
+        "pwopan",
+        "etan"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q575",
+      "matiere": "Matematik",
+      "difficulte": "fasi",
+      "question": "Yon sak gen 8 boul wouj ak 4 boul ble. Ki pwobabilite pou tire yon boul wouj?",
+      "options": [
+        "8/4",
+        "1/12",
+        "9/12",
+        "8/12"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q576",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kouran sinizoyidal gen entansite maksimòm 4√2 A. Ki entansite efikas li?",
+      "options": [
+        "3 A",
+        "2 A",
+        "5.656 A",
+        "4 A"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q577",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki mas molè yon alkin ki gen 8 kabòn? (C=12, H=1)",
+      "options": [
+        "110 g/mol",
+        "112 g/mol",
+        "111 g/mol",
+        "220 g/mol"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q578",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Swit aritmetik: u1=8, rezon 6. Ki sòm 13 premye tèm yo?",
+      "options": [
+        "571",
+        "572",
+        "286",
+        "573"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q579",
+      "matiere": "Filozofi",
+      "difficulte": "nòmal",
+      "question": "Ki nosyon filozofik ki vle di: pati lespri a ki chape anba konsyans?",
+      "options": [
+        "filozofi",
+        "metafizik",
+        "mit",
+        "enkonsyan"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q580",
+      "matiere": "Ekonomi",
+      "difficulte": "fasi",
+      "question": "Yon Leta gen 460 milya rekèt ak 570 milya depans. Ki sòld bidjè a?",
+      "options": [
+        "-100 milya",
+        "+1030 milya",
+        "+110 milya",
+        "-110 milya"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q581",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Kisa ki karakterize \"albinis\"?",
+      "options": [
+        "mank pigman melanin",
+        "pèt yon moso materyèl jenetik",
+        "fòmil kwomozomik 47,XXX",
+        "fòmil kwomozomik 47,XXY"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q582",
+      "matiere": "Fizik",
+      "difficulte": "nòmal",
+      "question": "Yon kouran sinizoyidal gen entansite maksimòm 2√2 A. Ki entansite efikas li?",
+      "options": [
+        "1 A",
+        "2 A",
+        "4 A",
+        "3 A"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q583",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Ki detèminan matris [[5, 2], [6, 2]]?",
+      "options": [
+        "-2",
+        "8",
+        "-1",
+        "-3"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q584",
+      "matiere": "Filozofi",
+      "difficulte": "difisil",
+      "question": "Ki pansè yo asosye ak \"moral devwa a\"?",
+      "options": [
+        "Hobbes",
+        "Kant",
+        "Bachelard",
+        "Platon"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q585",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Ki wòl \"testostewòn\"?",
+      "options": [
+        "prepare matris la pou yon gwosès",
+        "fè to sik nan san monte",
+        "fè to sik nan san desann",
+        "devlope karaktè seksyèl gason"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q586",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "f(x) = 6x² + 4x. Ki pant tanjant koub la nan x = 6?",
+      "options": [
+        "75",
+        "76",
+        "38",
+        "240"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q587",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 3 elèv nan yon gwoup 7 (lòd pa konte)?",
+      "options": [
+        "35",
+        "34",
+        "70",
+        "36"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q588",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: lit sivil ak ame kont okipan an?",
+      "options": [
+        "Blitzkrieg",
+        "CECA",
+        "rezistans",
+        "mondyalizasyon"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q589",
+      "matiere": "Istwa ak Jeyografi",
+      "difficulte": "difisil",
+      "question": "An ki lane sa a te pase: Premye Gè Mondyal la kòmanse?",
+      "options": [
+        "1933",
+        "1946",
+        "1957",
+        "1914"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q590",
+      "matiere": "Syans Lavi",
+      "difficulte": "difisil",
+      "question": "Ki non yo bay: pwoblèm koagilasyon ki lye ak kwomozòm X?",
+      "options": [
+        "sendwòm Klinefelter",
+        "emofili",
+        "albinis",
+        "drepanositoz"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q591",
+      "matiere": "Syans Lavi",
+      "difficulte": "nòmal",
+      "question": "Nan byoloji, kisa \"glikojenoliz\" ye?",
+      "options": [
+        "dekonpozisyon glikojèn an glikoz",
+        "reyaksyon otomatik yon moun fèt avè l",
+        "selil nè ki transmèt mesaj nève",
+        "konstitisyon jenetik yon moun"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q592",
+      "matiere": "Fizik",
+      "difficulte": "difisil",
+      "question": "Yon kondiktè 0.5 m ak 9 A pèpandikilè ak yon chan 0.4 T. Ki fòs Laplace la?",
+      "options": [
+        "11.8 N",
+        "0.9 N",
+        "3.8 N",
+        "1.8 N"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q593",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Yon kapital 5000 goud plase ak enterè senp 6% pa an pandan 4 an. Konbyen enterè sa bay?",
+      "options": [
+        "1200 goud",
+        "1202 goud",
+        "1201 goud",
+        "1210 goud"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q594",
+      "matiere": "Anglè",
+      "difficulte": "fasi",
+      "question": "Kisa mo anglè \"rainfall\" vle di?",
+      "options": [
+        "lapli ki tonbe",
+        "fatra",
+        "tè (pou plante)",
+        "debwazman"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "q595",
+      "matiere": "Kreyòl",
+      "difficulte": "difisil",
+      "question": "Kisa figi estil \"ipèbòl\" ye?",
+      "options": [
+        "bay yon bagay oswa yon bèt karakteristik moun",
+        "egzajere yon reyalite pou frape lespri",
+        "mete de lide opoze youn bò kot lòt",
+        "di kontrè sa moun nan panse pou moke"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q596",
+      "matiere": "Matematik",
+      "difficulte": "nòmal",
+      "question": "Ki modil nonb konplèks z = 5 + 12i?",
+      "options": [
+        "12",
+        "15",
+        "13",
+        "26"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q597",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki kategori gramatikal ki gen wòl sa a: eksprime yon emosyon sibit ak yon mo izole?",
+      "options": [
+        "adjektif",
+        "konjonksyon",
+        "entèjeksyon",
+        "detèminan"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "q598",
+      "matiere": "Matematik",
+      "difficulte": "difisil",
+      "question": "Konbyen fason pou chwazi 2 elèv nan yon gwoup 10 (lòd pa konte)?",
+      "options": [
+        "22.5",
+        "55",
+        "90",
+        "45"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "q599",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Nan chimi òganik, kisa \"sibstitisyon\" ye?",
+      "options": [
+        "konpoze ki gen menm fòmil brit men estrikti diferan",
+        "yon atòm nan molekil la ranplase pa yon lòt",
+        "izomè ki diferan pa repatisyon kabòn bò kote gwoup fonksyonèl la",
+        "anpil ti molekil ki asanble pou fè yon gwo molekil"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q600",
+      "matiere": "Kreyòl",
+      "difficulte": "nòmal",
+      "question": "Ki tèm ki vle di: sans anplis yon mo pran selon kontèks ak santiman?",
+      "options": [
+        "derivasyon",
+        "konotasyon",
+        "chan leksikal",
+        "rejis langaj"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "q601",
+      "matiere": "Chimik",
+      "difficulte": "difisil",
+      "question": "Ki tèm ki vle di: konpoze ki gen menm fòmil brit men estrikti diferan?",
+      "options": [
+        "polimerizasyon",
+        "adisyon",
+        "izomè",
+        "metameri"
+      ],
+      "reponse": 2
+    }
+  ]
+}
