@@ -1,140 +1,62 @@
-const DB_NAME = 'ns4-offline-db';
-const DB_VERSION = 2;
-const STORE_NAME = 'files';
-const MANIFEST_VERSION = 'v10';
+const CACHE = 'ns4-v11';
+const LOCAL = ['./', 'index.html', 'home.html', 'home.js', 'login.html', 'inscription.html',
+  'quiz.html', 'quiz.js', 'questions.js', 'exam.html', 'defi.html', 'defi.js', 'fòmil.html',
+  'vocab.html', 'paramèt.html', 'paramet.js', 'pwofil.html', 'pwofil.js', 'ranking.html', 'ranking.js',
+  'milti.html', 'milti.js', 'avi.html', 'gid.js', 'ads.js', 'nav.js', 'notifications.js', 'stats.js',
+  'ns4-content.js', 'ns4-correction.js', 'ns4-math.js', 'tyle.css', 'version.json'];
+const FB = 'https://www.gstatic.com/firebasejs/8.10.1/firebase-';
+const RAW = 'https://raw.githubusercontent.com/radot1530-ai/ns4supportplus/main/questions/';
+const EXTERNAL = [FB + 'app.js', FB + 'auth.js', FB + 'database.js',
+  'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js', RAW + 'quiz.json', RAW + 'defi.json'];
+const HOSTS = ['www.gstatic.com', 'cdn.jsdelivr.net', 'raw.githubusercontent.com',
+  'fonts.googleapis.com', 'fonts.gstatic.com'];
+const ALL = LOCAL.map(f => new URL(f, self.location).href).concat(EXTERNAL);
 
-const BASE_PATH = new URL('.', self.location).pathname;
-
-// 🔵 Noms de fichiers corrigés (style.css, paramet.html)
-const FILE_NAMES = [
-  'index.html',
-  'ads.js', 'nav.js',
-  'defi.html', 'defi.js',
-  'exam.html',
-  'fòmil.html',
-  'home.html', 'home.js',
-  'inscription.html',
-  'login.html',
-  'milti.html', 'milti.js',
-  'notifications.js',
-  'ns4-content.js',
-  'ns4-correction.js',
-  'ns4-math.js',
-  'paramet.js', 'paramet.html', // Corrigé (sans accent pour éviter les bugs WebView)
-  'pwofil.html', 'pwofil.js',
-  'quiz.html', 'quiz.js',
-  'ranking.html', 'ranking.js',
-  'stats.js',
-  'tyle.css',                  // Corrigé (style.css au lieu de tyle.css)
-  'vocab.html'
-];
-
-const ALL_FILES = FILE_NAMES.map((f) => BASE_PATH + f);
-const ROOT_ALIAS = BASE_PATH;
-
-function openDB() {
-  return new Promise((resolve, reject) => {
-    const req = indexedDB.open(DB_NAME, DB_VERSION);
-    req.onupgradeneeded = () => {
-      const db = req.result;
-      if (!db.objectStoreNames.contains(STORE_NAME)) db.createObjectStore(STORE_NAME);
-    };
-    req.onsuccess = () => resolve(req.result);
-    req.onerror = () => reject(req.error);
-  });
-}
-
-async function idbPut(key, data) {
-  const db = await openDB();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE_NAME, 'readwrite');
-    tx.objectStore(STORE_NAME).put(data, key);
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-  });
-}
-
-async function idbGet(key) {
-  const db = await openDB();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE_NAME, 'readonly');
-    const req = tx.objectStore(STORE_NAME).get(key);
-    req.onsuccess = () => resolve(req.result || null);
-    req.onerror = () => reject(req.error);
-  });
-}
-
-async function broadcast(msg) {
-  const clientsList = await self.clients.matchAll({ includeUncontrolled: true, type: 'window' });
-  clientsList.forEach((client) => client.postMessage(msg));
-}
-
-async function downloadAllFiles() {
-  const total = ALL_FILES.length;
+// Telechaje sèlman sa ki manke; yon fichye ki echwe pa bloke lòt yo
+async function precache() {
+  const c = await caches.open(CACHE);
+  const missing = [];
+  for (const u of ALL) if (!(await c.match(u))) missing.push(u);
+  if (!missing.length) return;
+  const tell = async (type, done) => (await self.clients.matchAll({ includeUncontrolled: true }))
+    .forEach(w => w.postMessage({ type, done, total: missing.length }));
   let done = 0;
-  await broadcast({ type: 'dl-start', done: 0, total });
-
-  await Promise.all(ALL_FILES.map(async (url) => {
+  await tell('dl-start', 0);
+  await Promise.all(missing.map(async u => {
     try {
-      const res = await fetch(url, { cache: 'no-store' });
-      if (!res.ok) { console.warn('SW: 404 sou', url); return; }
-      const body = await res.blob();
-      const contentType = res.headers.get('content-type') || '';
-      await idbPut(url, { body, contentType, manifestVersion: MANIFEST_VERSION });
-
-      if (url === BASE_PATH + 'index.html') {
-        await idbPut(ROOT_ALIAS, { body, contentType, manifestVersion: MANIFEST_VERSION });
-      }
-    } catch (e) {
-      console.warn('SW: erè telechajman', url, e);
-    } finally {
-      done++;
-      await broadcast({ type: 'dl-progress', done, total });
-    }
+      const r = await fetch(u, { cache: 'reload' });
+      if (r.ok) await c.put(u, r);
+    } catch (e) { console.warn('SW', u, e); }
+    await tell('dl-progress', ++done);
   }));
-
-  await broadcast({ type: 'dl-complete', done, total });
+  await tell('dl-complete', done);
 }
 
-self.addEventListener('install', (event) => {
-  event.waitUntil(downloadAllFiles().then(() => self.skipWaiting()));
+self.addEventListener('install', e => e.waitUntil(precache().then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
+  await self.clients.claim();
+})()));
+self.addEventListener('message', e => {
+  if (e.data && e.data.type === 'check-update') e.waitUntil(precache());
 });
 
-self.addEventListener('activate', (event) => {
-  // 🔵 Ne relance pas downloadAllFiles() ici pour éviter les téléchargements en double
-  event.waitUntil(self.clients.claim());
-});
-
-// 🔵 Stratégie optimisée : Chercher d'abord dans le Cache / IndexedDB
-self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
-  const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin) return;
-
-  event.respondWith((async () => {
-    // 1. Regarder si le fichier est déjà dans IndexedDB
-    const cached = await idbGet(url.pathname);
-    if (cached) {
-      return new Response(cached.body, { headers: { 'Content-Type': cached.contentType } });
-    }
-
-    // 2. Sinon, essayer de le récupérer en réseau
-    try {
-      const res = await fetch(event.request);
-      if (res && res.ok) {
-        const clone = res.clone();
-        const body = await clone.blob();
-        const contentType = res.headers.get('content-type') || '';
-        idbPut(url.pathname, { body, contentType, manifestVersion: MANIFEST_VERSION });
-      }
-      return res;
-    } catch (e) {
-      // 3. Repli si aucune donnée
-      if (event.request.mode === 'navigate') {
-        const fallback = await idbGet(BASE_PATH + 'index.html');
-        if (fallback) return new Response(fallback.body, { headers: { 'Content-Type': fallback.contentType } });
-      }
-      return new Response('Offline — done pa disponib.', { status: 503 });
-    }
-  })());
+// Bay kopi ki sove a touswit, epi mete l ajou dèyè si gen entènèt
+self.addEventListener('fetch', e => {
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== 'GET') return;
+  if (url.origin !== self.location.origin && !HOSTS.includes(url.hostname)) return;
+  const work = (async () => {
+    const c = await caches.open(CACHE);
+    const old = await c.match(req, { ignoreSearch: url.origin === self.location.origin, ignoreVary: true });
+    const fresh = fetch(req).then(async r => {
+      if (r.ok || r.type === 'opaque') await c.put(req, r.clone());
+      return r;
+    }).catch(() => null);
+    return { old, fresh };
+  })();
+  e.respondWith(work.then(async ({ old, fresh }) => old || (await fresh) ||
+    (req.mode === 'navigate' && await caches.match(new URL('index.html', self.location).href)) ||
+    Response.error()));
+  e.waitUntil(work.then(w => w.fresh));
 });
